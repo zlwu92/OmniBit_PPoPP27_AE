@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "workload_config": "workloads.yaml",
+  "original_omnibit_configs": {"apps": "apps.yaml", "exec": "exec.yaml"},
+  "upstreams": {"bitgen": "baseline/BitGen", "omnibit": "src/omnibit"},
+  "reference": {
+    "primary_gpu": "NVIDIA GeForce RTX 3090",
+    "input_bytes": 100000000
+  },
+  "runner_options": {
+    "overall": {
+      "native_timeout_seconds": 600,
+      "cumulative_native_timeout_seconds": 1800,
+      "bitgen_protomata_timeout_seconds": 300,
+      "bitgen_protomata_cumulative_timeout_seconds": 1800,
+      "bitgen_cuda_home": "/usr/local/cuda-12.3",
+      "bitgen_cuda_home_compute_major_12": "/usr/local/cuda-12.8",
+      "native_exec_configs": {
+        "bitgen": "exec_tune_best_arpg_1input.yaml",
+        "icgrep": "exec_icgrep_arpg_1input.yaml",
+        "hyperscan": "exec_baseline_hs_arpg_1input.yaml",
+        "ngap": "exec_baseline_arpg_1input.yaml"
+      },
+      "omnibit": {
+        "bytes_per_word": 32,
+        "block_size": 128,
+        "niters": 1,
+        "brill_words_by_gpu_memory": {
+          "threshold_mib": 48000,
+          "below_threshold": 1562500,
+          "at_or_above_threshold": 3125000
+        },
+        "brill_cumulative_words_by_gpu_memory": {
+          "threshold_mib": 48000,
+          "below_threshold": 3125000,
+          "at_or_above_threshold": 3125000
+        },
+        "flags": [
+          "--use_interleaved_rewrite_pass",
+          "--use_rebalance",
+          "--use_adaptive_cc_store",
+          "--cc_adaptive_mode",
+          "None"
+        ],
+        "flags_by_app": {
+          "Brill": [
+            "--use_interleaved_rewrite_pass",
+            "--use_rebalance",
+            "--use_mem_reuse",
+            "--use_adaptive_cc_store",
+            "--cc_adaptive_mode",
+            "use_model"
+          ]
+        }
+      }
+    },
+    "breakdown": {
+      "cuda_home": "/usr/local/cuda-12.3",
+      "input_words_by_app": {
+        "Brill": 1250000,
+        "CAV": 3125000,
+        "Dotstar": 3125000,
+        "Protomata": 3125000,
+        "Snort": 3125000,
+        "Yara": 3125000,
+        "Bro": 3125000,
+        "ExactMatch": 3125000,
+        "Ranges1": 3125000,
+        "TCP": 3125000
+      },
+      "base_sequential_chunks": 10,
+      "sample_pct_by_app": {
+        "Brill": 20,
+        "CAV": 20,
+        "Dotstar": 20,
+        "Protomata": 70,
+        "Snort": 30,
+        "Yara": 20,
+        "Bro": 20,
+        "ExactMatch": 20,
+        "Ranges1": 20,
+        "TCP": 20
+      },
+      "flags_by_configuration": {
+        "base": ["--prof_base_fuse"],
+        "rewrite": ["--use_interleaved_rewrite_pass"],
+        "rewrite_partition": ["--use_interleaved_rewrite_pass", "--use_rebalance"],
+        "full": ["--use_interleaved_rewrite_pass", "--use_rebalance", "--use_adaptive_cc_store", "--cc_adaptive_mode", "use_model"]
+      }
+    }
+  },
+  "plot_policies": {
+    "ae_current": {
+      "description": "Current AE measurements; Brill x10 is already a full 100 MB run",
+      "omnibit_brill_scale_by_pct": {},
+      "bitgen_protomata_scale_by_pct": {"30": 30.0, "60": 60.0, "100": 100.0}
+    },
+    "submitted_figure": {
+      "description": "Values embedded in Figure 13 PDFs",
+      "omnibit_brill_scale_by_pct": {"10": 0.5},
+      "bitgen_protomata_scale_by_pct": {"30": 50.0, "60": 100.0, "100": 100.0}
+    },
+    "paper_text_current_plotter": {
+      "description": "Later plotter and paper-text Gmean convention",
+      "omnibit_brill_scale_by_pct": {"10": 0.5, "30": 0.5, "60": 0.5, "100": 0.5},
+      "bitgen_protomata_scale_by_pct": {"30": 50.0, "60": 100.0, "100": 100.0}
+    }
+  },
+  "experiments": {
+    "smoke": {
+      "paper": ["artifact_sanity"],
+      "systems": ["bitgen", "omnibit"],
+      "configurations": ["base", "full"],
+      "apps": ["Brill"],
+      "percentages": [10],
+      "input_bytes": [5000000],
+      "pipeline": ["prepare", "run", "collect", "validate"]
+    },
+    "single_batch": {
+      "paper": ["Figure 13a", "Table 2 (10%)"],
+      "systems": ["omnibit", "bitgen", "ngap", "hyperscan", "icgrep"],
+      "configuration_overrides": {
+        "omnibit": {"Brill": ["x10"]},
+        "icgrep": {"*": ["runtime", "compile"]}
+      },
+      "system_input_bytes": {"ngap": 5000000},
+      "apps": "all",
+      "percentages": [10],
+      "pipeline": ["prepare", "run", "collect", "validate", "plot"]
+    },
+    "overall": {
+      "paper": ["Figure 13", "Table 2"],
+      "systems": ["omnibit", "bitgen", "ngap", "hyperscan", "icgrep"],
+      "input_overrides": [
+        {
+          "system": "ngap",
+          "percentages": [10, 30, 60, 100],
+          "input_bytes": 1000000
+        },
+        {
+          "system": "bitgen",
+          "apps": ["Protomata"],
+          "percentages": [30, 60, 100],
+          "input_bytes": 1000000
+        }
+      ],
+      "apps": "all",
+      "percentages": [30, 60, 100],
+      "configuration_overrides": {
+        "omnibit": {"Brill": ["x10"]},
+        "icgrep": {"*": ["runtime", "compile"]}
+      },
+      "plot_fallbacks": [
+        {
+          "system": "icgrep",
+          "app": "Yara",
+          "target_pct": 100,
+          "source_pct": 60
+        }
+      ],
+      "expected_failures": [
+        {
+          "system": "icgrep",
+          "app": "Yara",
+          "target_pct": 100
+        }
+      ],
+      "pipeline": ["prepare", "run", "collect", "validate", "plot"]
+    },
+    "breakdown": {
+      "paper": ["Figure 14", "kernel-count table"],
+      "systems": ["omnibit"],
+      "configurations": ["rewrite", "rewrite_partition", "full"],
+      "apps": "all",
+      "percentages": [100],
+      "input_bytes": [100000000],
+      "pipeline": ["run", "collect", "validate", "plot"]
+    },
+    "sensitivity": {
+      "paper": ["Figure 15", "Figure 16"],
+      "systems": ["omnibit"],
+      "apps": "all",
+      "percentages": [20],
+      "input_bytes": [100000000],
+      "input_overrides": [
+        {"system": "omnibit", "apps": ["Brill"], "percentages": [20],
+         "input_bytes": 45000000}
+      ],
+      "sweeps": {
+        "eta": {"values": [5, 10, 20, 40], "apps": "all"},
+        "tau": {"values": [0.5, 1, 1.5, 2], "apps": ["Brill", "Bro", "ExactMatch", "Ranges1", "TCP"]}
+      },
+      "paper_tau_apps": ["Brill", "Bro", "ExactMatch", "Ranges1", "TCP"],
+      "extended_tau_apps": ["Brill", "Bro", "ExactMatch", "Ranges1", "TCP"],
+      "pipeline": ["run", "collect", "validate", "plot"]
+    },
+    "scalability": {
+      "paper": ["Figure 17"],
+      "systems": ["omnibit"],
+      "apps": "all",
+      "percentages": [10],
+      "input_bytes": [5000000, 10000000, 20000000, 40000000, 100000000],
+      "pipeline": ["run", "collect", "validate", "plot"]
+    },
+    "portability": {
+      "paper": ["Figure 18"],
+      "systems": ["omnibit"],
+      "apps": "all",
+      "percentages": [100],
+      "input_bytes": [100000000],
+      "oom_fallback": {
+        "enabled": true,
+        "step_bytes": 1000000,
+        "minimum_input_bytes": 50000000
+      },
+      "gpus": ["NVIDIA RTX PRO 5000 Blackwell"],
+      "reference_gpu_data": "reference/data/portability/multi_pct_3090_0326.csv",
+      "pipeline": ["run", "collect", "validate", "plot"]
+    },
+    "portability-submitted": {
+      "paper": ["Figure 18 submitted producer validation"],
+      "systems": ["omnibit"],
+      "apps": "all",
+      "percentages": [100],
+      "input_bytes": [100000000],
+      "configurations": ["none"],
+      "configuration_overrides": {
+        "omnibit": {"Brill": ["none", "use_model"]}
+      },
+      "pipeline": ["run", "collect", "validate"]
+    }
+  }
+}

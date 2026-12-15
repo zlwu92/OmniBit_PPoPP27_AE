@@ -1,0 +1,11 @@
+app_name,input_size,target_pct,row_type,stage_pct,throughput,mem_gb,nonzero_bits,success_runs,status,ir_path
+Brill,1250000,100,stage,10,0.480,1.439,3413415,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,20,0.441,1.386,1289175,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,30,0.428,1.453,1513786,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,40,0.428,1.485,3094654,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,50,0.442,1.440,581786,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,60,0.406,1.543,72480,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,70,0.425,1.397,959320,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,80,0.396,1.728,139428,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,90,0.380,1.392,779700,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1250000,100,stage,100,0.396,1.375,23380,,OK,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo

@@ -1,0 +1,335 @@
+/NativePayload_ARP/
+/C2Bridge/
+/Infrastructure-Assessment/
+/shellcodeTester/
+/gray_hat_csharp_code/
+/NativePayload_ReverseShell/
+/DotNetAVBypass/
+/HexyRunner/
+/SharpOffensiveShell/
+/reconness/
+/tvasion/
+/ibombshell/
+/RemoteProcessInjection/
+/njRAT-0\.7d-Stub-CSharp/
+/CACTUSTORCH/
+/PandaSniper/
+/xbapAppWhitelistBypassPOC/
+/StageStrike/
+/Start finging of LAN hosts\.\.\./
+/Finding was fault\. Unexpective error/
+/Was found %i hosts in LAN:/
+/Hosts was't found\./
+/Start finging of OPC Servers\.\.\./
+/Was found %i OPC Servers\./
+/OPC Servers not found\. Programm finished/
+/%s\[%s\]!!!EXEPTION %i!!!/
+/Start finging of OPC Tags\.\.\./
+/\\\\\\\\\.\\\\pipe\\\\mypipe-f/
+/\\\\\\\\\.\\\\pipe\\\\mypipe-h/
+/\\\\qln\.dbx/
+/\*\.yls/
+/\\\\\*\.xmd/
+/fertger/
+/[^0-9a-zA-Z]~tracedscn\.yls[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[!\]Start[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[\+\]Get WSADATA[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[-\]Can not get local ip[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[\+\]Local:[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[-\]Threads number > Hosts number[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[-\]Connection error[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]bddd4e2b84fa2ad61eb065e7797270ff\.exe[^0-9a-zA-Z]/
+/Mozilla/4\.0 \(compatible; MSIE 8\.0; Win32\)/
+/HawkEye Keylogger/
+/Dear HawkEye Customers!/
+/HawkEye Logger Details:/
+/Not a valid SQLite 3 Database File/
+/1\.85 \(Hash, version 2, native byte-order\)/
+/Unknow database format/
+/SQLite format 3/
+/[^0-9a-zA-Z]SEE_MASK_NOZONECHECKS[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Execute ERROR[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]cmd\.exe /c ping 0 -n 2 & del[^0-9a-zA-Z]/
+/<mcconf><ver>/
+/</autorun></mcconf>/
+/<moduleconfig><autostart>/
+/</autoconf></moduleconfig>/
+/<igroup><dinj>/
+/</dinj></igroup>/
+/<servconf><expir>/
+/</plugins></servconf>/
+/<slist><sinj>/
+/</sinj></slist>/
+/[^0-9a-zA-Z]SETTINGS[^0-9a-zA-Z]/
+/Client\.exe/
+/\(\{0\}:\{1\}:\{2\}\)/
+/[^0-9a-zA-Z]/bin/busybox rm[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/busybox echo[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/busybox wget[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/busybox tftp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/busybox cp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/busybox chmod[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/busybox cat[^0-9a-zA-Z]/
+/CSCCNG/
+/CscCngOpen/
+/CscCngClose/
+/%d,%02d;/
+/[^0-9a-zA-Z]PowerShadow2011[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]adbrowser[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]pip creat failed[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]are you there\? [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]success kill process ok[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Vista\|08\|Win7[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]kbdclass\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\QwLog_%d-%02d-%02d-%02d%02d%02d\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\QwLog_%d-%02d-%02d-%02d%02d%02d\.xml[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Log Used \(number of windows\) - %d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Log Limit \(number of windows\) - %d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Process or User Default Language[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Windows 98/Me, Windows NT 4\.0 and later: Vietnamese[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Logging of keystrokes is switched ON[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Logging of keystrokes is switched OFF[^0-9a-zA-Z]/
+/Qwerty is currently logging active windows with titles containing the fo/
+/[^0-9a-zA-Z]Windows 95, Windows NT 4\.0 only: Korean \(Johab\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]FAILED to get Qwerty Status[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Successfully retrieved Log from Implant\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Logging of all Windows is toggled ON[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Logging of all Windows is toggled OFF[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Qwerty FAILED to retrieve window list\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- UNSUCCESSFUL Log Retrieval from Implant\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- Log files were NOT generated![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Windows 2000/XP: Armenian\. This is Unicode only\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]- This machine is using a PS/2 Keyboard - Continue on using QWERTY[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Device\\\\StreamPortal[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Device\\\\PNTFILTER[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\BaseNamedObjects\\\\_transmition_synchronization_[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Winqual\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Registry\\\\Machine\\\\SYSTEM\\\\CurrentControlSet\\\\Control\\\\Class\\\\\{4D36E972-E325-11CE-BFC1-08002BE10318\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Registry\\\\Machine\\\\System\\\\CurrentControlSet\\\\Control\\\\Class\\\\\{4D36E972-E325-11CE-BFC1-08002BE10318\}\\\\[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Port Layer[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\BaseNamedObjects\\\\\{93144EB0-8E3E-4591-B307-8EEBFE7DB28E\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Ndi\\\\Interfaces[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Device\\\\\{93144EB0-8E3E-4591-B307-8EEBFE7DB28F\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\BaseNamedObjects\\\\EKV0000000000[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Proxies destination address/port for TCP[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Transport-Data Proxy Sub-Layer[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]NTOSKRNL\.EXE[^0-9a-zA-Z]/
+/RedLeavesSCMDSimulatorMutex/
+/red_autumnal_leaves_dllmain\.dll/
+/\\\\NamePipe_MoreWindows/
+/\{AAFFC4F0-E04B-4C7C-B40A-B45DE971E81E\}/
+/\\\\\\\\\.\\\\pipe\\\\\{AAFFC4F0-E04B-4C7C-B40A-B45DE971E81E\}/
+/\\\\\\\\\.\\\\pipe\\\\\{AB6172ED-8105-4996-9D2A-597B5F827501\}/
+/Global\\\\\{B54E3268-DE1E-4c1e-A667-2596751403AD\}/
+/SELECT `Data` FROM `Binary` WHERE `Name`='%s%i'/
+/SELECT `Data` FROM `Binary` WHERE `Name`='CryptHash%i'/
+/SELECT `%s` FROM `%s` WHERE `%s`='CAData%i'/
+/msisvc_32@/
+/PROP=/
+/-Embedding/
+/S:\(ML;;NW;;;LW\)/
+/\\\\DosDevices\\\\port_optimizer/
+/PortOptimizerTermSrv/
+/[^0-9a-zA-Z]Global\\\\\{B54E3268-DE1E-4c1e-A667-2596751403AD\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msisvc_32@[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]svcmsi_32\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msi3_32\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msi4_32\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT `Data` FROM `Binary` WHERE `Name`='%s%i'[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Sysinternals installer[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Process Explorer[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Installer for printer drivers and applications[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]HASHVAL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT `%s` FROM `%s` WHERE `%s`='CAData%i'[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Samsung Electronics Co\., Ltd\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT `UserName`, `Password`, `Attributes` FROM `CustomUserAccounts`[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT `UserName` FROM `CustomUserAccounts`[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT `Data` FROM `Binary` WHERE `Name`='CryptHash%i'[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSI Custom Action v3[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msi3_32[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Operating System[^0-9a-zA-Z]/
+/Device Protect ApplicatioN/
+/beep\.sys/
+/BEEP Driver/
+/Arkei/
+//server/gate/
+//server/grubConfig/
+/\\\\files\\\\/
+/SQLite/
+/nView_DiskLoydb/
+/nView_KeyLoydb/
+/nView_skins/
+/UsbLoydb/
+/%sBurn%s/
+/soul/
+/\\x00_Remote_\\x00/
+/_Gt_Remote_/
+/%sBurn\\\\workdll\.tmp/
+/RegCreateKeyW/
+/[^0-9a-zA-Z]\\\\\\\\192\.168\.56\.20\\\\IPC\$[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\172\.16\.99\.5\\\\IPC\$[^0-9a-zA-Z]/
+/WanaCrypt0r/
+/WNCRYT/
+/ssylka/
+/ustanavlivat/
+/poluchit/
+/pereslat/
+/derzhat/
+/vykhodit/
+/Nachalo/
+/[^0-9a-zA-Z]Wizard\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Browser\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]This email will be as confirmation you are ready to pay for decryption key\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Your important files are now encrypted due to a security problem with your PC![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]write\.php\?info=[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] \* Do not try to decrypt your data using third party software, it may cause permanent data loss\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] \* Do not rename encrypted files\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.compositiontemplate[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]You have to pay for decryption in Bitcoins\. The price depends on how fast you write to us\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\READ_IT\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.lastlogin[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.logonxp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] \* Decryption of your files with the help of third parties may cause increased price[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]After payment we will send you the decryption tool that will decrypt all your files\.[^0-9a-zA-Z]/
+/\\\\unknow\.zip/
+/[^0-9a-zA-Z]SYSTEM\\\\CurrentControlSet\\\\Services\\\\%ls[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\*\.pcmt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\*\.pcmi[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]sc create %ls type= own start= auto error= ignore binpath= \\"%ls\\" displayname= \\"%ls\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]10\.15\.1\.69:3128[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mozilla/4\.0 \(compatible; MSIE 7\.0; Windows NT 5\.1; InfoPath\.1\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/c sc stop %s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]sc start %ls[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]93\.115\.27\.57[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]5\.39\.218\.152[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]tierexe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]comsys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]195\.16\.88\.6[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TieringService[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00DEF[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00DEF-C[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00DEF-WS[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00DEF-EP[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00DC-2-TEMP[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00DC-2[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00CES-McA-TEMP[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00SRV_WSUS[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00SRV_DC-2[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TEMP\\x00\\x00SCE-WSUS01[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Error params Arguments!!![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\^\(\.\+\?\.exe\)\.\*\\\\s\+-ip\\\\s\*=\\\\s\*\(\.\+\)\\\\s\+-ports\\\\s\*=\\\\s\*\(\.\+\)\$[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Exhample:App\.exe -ip= 127\.0\.0\.1-100,[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Error IP Range %ls - %ls[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Can't closesocket\.[^0-9a-zA-Z]/
+/system32\\\\cmd\.exe/
+/C:\\\\Windows\\\\System32\\\\sysprep\\\\sysprep\.exe/
+/%SystemRoot%\\\\system32\\\\cmd\.exe/
+/\\\\Drivers\\\\usbmgr\.tmp/
+/\\\\Drivers\\\\usbmgr\.sys/
+/irene/
+/cmd\.exe /cREG add HKCU\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Policies\\\\ActiveDesktop /v NoChangingWallPaper /t REG_DWOR/
+/[^0-9a-zA-Z]C:\\\\Users\\\\file1\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]C:\\\\Users\\\\file2\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]C:\\\\Users\\\\file\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] /v Wallpaper /t REG_SZ /d %temp%\\\\IMG\.jpg /f[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] /v DisableAntiSpyware /t REG_DWORD /d 1 /f[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]All your file has been locked\. You must pay money to have a key\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]After we receive Bitcoin from you\. We will send key to your email\.[^0-9a-zA-Z]/
+/OcYjzPUtJkNbLOABqYvNbvhZf/
+/gwiXxyIDDtoYzgMSRGMckRbJi/
+/BclWgISTcaGjnwrzSCIuKruKm/
+/CJyUSiUNrIVbgksjxpAMUkAJJ/
+/fAMVdoPUEyHEWdxQIEJPRYbEN/
+/CIGQUctdcUPqUjoucmcoffECY/
+/wcZfHOgetgAExzSoWFJFQdAyO/
+/DqYKDnIoLeZDWYlQWoxZnpfPR/
+/MkhMoOHCbGUMqtnRDJKnBYnOj/
+/sHEqLMGglkBAOIUfcSAgMvZfs/
+/JtZApJhbFAIFxzHLjjyEQvtgd/
+/IIQrSWZEMmoQIKGuxxwoTwXka/
+/[^0-9a-zA-Z]shared arguments too big[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]self inject pid: %[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]injected shellcode at 0x%lx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]target pid: %d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]mapping '%s' into memory at 0x%lx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]shellcode injection addr: 0x%lx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]loading elf at: 0x%llx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\"svchost\.exe\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\"Host Process for Windows Services\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s; %S=%S[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://%S:%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Operating System\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]nKERNEL32\.DLL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]@ReturnValue[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]domcommon\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]aiomgr\.exe[^0-9a-zA-Z]/
+/\\\\drivercashe\\\\/
+/\\\\microsoft\\\\windwos\\\\/
+/\\\\DosDevices\\\\LOADHIDDENDRIVER/
+/\\\\Device\\\\LOADHIDDENDRIVER/
+/Global\\\\state_maping/
+/Global\\\\unInstall_event_1554_Ower/
+/FindFirstFile/
+/FindNextFile/
+/FindResource/
+/LoadResource/
+/[^0-9a-zA-Z]C:\\\\ddd\\\\a1\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/Home/SaveFile\?commandId=CmdResult=[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT \* FROM AntiVirusProduct[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]C:\\\\ddd\\\\wer2\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Microsoft\\\\Windows\\\\tmp43hh11\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]C:\\\\ProgramData\\\\stat2\.dat[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Start Keylog Done[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft\\\\Windows\\\\tmp43hh11\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]schtasks /Create /SC ONCE /TN viserion_%u /RU SYSTEM /TR \\"%ws\\" /ST %02d:%02d:00[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]dispci\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\\.\\\\GLOBALROOT\\\\ArcName\\\\multi\(0\)disk\(0\)rdisk\(0\)partition\(1\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Enter password#1: [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Enter password#2: [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]C:\\\\Windows\\\\cscc\.dat[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]schtasks /Delete /F /TN %ws[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\AppData[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Readme\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Disk decryption completed[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Files decryption completed[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://diskcryptor\.net/[^0-9a-zA-Z]/
+/\.3ds\.7z\.accdb\.ai\.asm\.asp\.aspx\.avhd\.back\.bak\.bmp\.brw\.c\.cab\.cc\.cer\.cfg\.conf\.cpp\.crt\.cs\.ctl\.cxx\.dbf\.der\.dib\.disk\.djvu\.doc\.docx\.dwg\./
+/[^0-9a-zA-Z]Disable your anti-virus and anti-malware programs[^0-9a-zA-Z]/
+/pages\.touchpadz\.com/
+/bat\.touchpadz\.com/
+/stat\.touchpadz\.com/
+/sk2\.touchpadz\.com/
+/\.pyc/
+/__module__/
+/<module>/
+/import Ts/
+/def ts_/
+/TS_cnames\.py/
+/TRICON/
+/TriStation /
+/ chassis /
+/GetCpStatus/
+/ts_/
+/ sequence/
+/import Ts(Hi|Low|Base)[^:alpha:]/
+/module\s?version/
+/bad /
+/prog_cnt/
+/TsBase\.py/
+/\.TsBase\(/
+/TsHi\.py/
+/keystate/
+/GetProjectInfo/
+/GetProgramTable/
+/SafeAppendProgramMod/
+/\.TsHi\(/
+/TsLow\.py/
+/print_last_error/
+/\.TsLow\(/
+/tcm_/
+/ TCM found/
+/crc\.pyc/
+/CRC16_MODBUS/
+/Kotov Alaxander/
+/CRC_CCITT_XMODEM/
+/crc16ret/

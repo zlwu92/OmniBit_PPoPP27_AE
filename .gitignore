@@ -1,0 +1,45 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+build/
+build_*/
+generated/
+generated_*/
+dist/
+downloads/
+results/generated/
+figures/generated/
+figures/*
+!figures/omnibit-logo.png
+results/*
+!results/.gitkeep
+**/alignment/
+tests/
+# BitGen's full input corpus is distributed separately through Zenodo.
+baseline/BitGen/datasets/*
+!baseline/BitGen/datasets/.gitkeep
+# Built dependency prefixes are recreated by baseline/BitGen/bootstrap_deps.sh
+baseline/BitGen/parabix-devel/libllvm/
+baseline/BitGen/hscompile/lib/
+baseline/BitGen/.deps-lib/
+baseline/BitGen/.deps-src/
+baseline/DepenBit/
+*.log
+*.ncu-rep
+ncu_rep_csv
+.cache_bitgen/
+.tmp/
+generated_code
+baseline/BitGen/raw_results/
+baseline/BitGen/bitgen/*.so
+baseline/BitGen/VASim/vasim
+baseline/BitGen/VASim/libvasim.a
+baseline/BitGen/VASim/src/obj/
+.DS_Store
+
+# GitHub delivery keeps only the top-level README and the selected logo.
+*.md
+!/README.md
+*.png
+!figures/omnibit-logo.png

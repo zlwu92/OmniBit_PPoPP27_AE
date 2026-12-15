@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "my_pro5000": {
+      "hostnames": ["wuzhenlin-System-Product-Name"],
+      "gpu_model": null,
+      "python_env": "depenbit-py310",
+      "systems": null,
+      "result_suffix": ""
+    },
+    "hyliu3090": {
+      "hostnames": ["hyliu-Precision-7920-Tower"],
+      "gpu_model": "RTX 3090",
+      "python_env": "annsearch",
+      "systems": ["omnibit", "bitgen", "ngap", "hyperscan", "icgrep"],
+      "result_suffix": "hyliu3090"
+    },
+    "default": {
+      "hostnames": [],
+      "gpu_model": null,
+      "python_env": "depenbit-py310",
+      "systems": null,
+      "result_suffix": ""
+    }
+  }
+}

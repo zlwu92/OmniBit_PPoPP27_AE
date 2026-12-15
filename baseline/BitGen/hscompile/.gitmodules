@@ -1,0 +1,6 @@
+[submodule "lib/hyperscan"]
+	path = lib/hyperscan
+	url = https://github.com/intel/hyperscan.git
+[submodule "lib/mnrl"]
+	path = lib/mnrl
+	url = https://github.com/kevinaangstadt/mnrl.git

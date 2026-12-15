@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "percent_shards": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+  "reported_percentages": [10, 30, 60, 100],
+  "input_bytes": 100000000,
+  "basis_words": 3125000,
+  "applications": [
+    {
+      "name": "Brill", "bitgen_name": "Brill", "omnibit_name": "Brill",
+      "source_automaton": "ANMLZoo/Brill/anml/brill.1chip.anml",
+      "regex_chain": ["ANMLZoo/Brill/regex/brill.1chip.regex", "ANMLZoo/Brill/regex/brill.1chip.icgrep.regex", "ANMLZoo/Brill/regex/brill.1chip.icgrep.anml.regex", "ANMLZoo/Brill/regex/brill.1chip.icgrep.anml.unique.regex"],
+      "experiment_regex": "ANMLZoo/Brill/regex/brill.1chip.icgrep.anml.unique.regex",
+      "input": "ANMLZoo/Brill/inputs/output100MB.input",
+      "sample_prefix": "brill.1chip.icgrep.anml.unique.regex"
+    },
+    {
+      "name": "CAV", "bitgen_name": "CAV", "omnibit_name": "CAV",
+      "source_automaton": "ANMLZoo/ClamAV/anml/515_nocounter.1chip.anml",
+      "regex_chain": ["ANMLZoo/ClamAV/regex/515_nocounter.1chip.regex", "ANMLZoo/ClamAV/regex/515_nocounter.1chip.icgrep.regex", "ANMLZoo/ClamAV/regex/515_nocounter.1chip.icgrep.anml.regex", "ANMLZoo/ClamAV/regex/515_nocounter.1chip.icgrep.anml.unique.regex"],
+      "experiment_regex": "ANMLZoo/ClamAV/regex/515_nocounter.1chip.icgrep.anml.unique.regex",
+      "input": "ANMLZoo/ClamAV/inputs/output100MB.input",
+      "sample_prefix": "515_nocounter.1chip.icgrep.anml.unique.regex"
+    },
+    {
+      "name": "Dotstar", "bitgen_name": "Dotstar", "omnibit_name": "DS",
+      "source_automaton": "ANMLZoo/Dotstar/anml/backdoor_dotstar.1chip.anml",
+      "regex_chain": ["ANMLZoo/Dotstar/regex/backdoor_dotstar.1chip.regex.pcre", "ANMLZoo/Dotstar/regex/backdoor_dotstar.1chip.regex.icgrep.pcre", "ANMLZoo/Dotstar/regex/backdoor_dotstar.1chip.regex.icgrep.anml.pcre", "ANMLZoo/Dotstar/regex/backdoor_dotstar.1chip.regex.icgrep.anml.unique.pcre"],
+      "experiment_regex": "ANMLZoo/Dotstar/regex/backdoor_dotstar.1chip.regex.icgrep.anml.unique.pcre",
+      "input": "ANMLZoo/Dotstar/inputs/output100MB.input",
+      "sample_prefix": "backdoor_dotstar.1chip.regex.icgrep.anml.unique.pcre"
+    },
+    {
+      "name": "Protomata", "bitgen_name": "Protomata", "omnibit_name": "Pro",
+      "source_automaton": "ANMLZoo/Protomata/anml/2340sigs.1chip.anml",
+      "regex_chain": ["ANMLZoo/Protomata/regex/2340sigs.1chip.regex", "ANMLZoo/Protomata/regex/2340sigs.1chip.icgrep.regex", "ANMLZoo/Protomata/regex/2340sigs.1chip.icgrep.anml.regex", "ANMLZoo/Protomata/regex/2340sigs.1chip.icgrep.anml.unique.regex"],
+      "experiment_regex": "ANMLZoo/Protomata/regex/2340sigs.1chip.icgrep.anml.unique.regex",
+      "input": "ANMLZoo/Protomata/inputs/output100MB.input",
+      "sample_prefix": "2340sigs.1chip.icgrep.anml.unique.regex"
+    },
+    {
+      "name": "Snort", "bitgen_name": "Snort", "omnibit_name": "Snort",
+      "source_automaton": "ANMLZoo/Snort/anml/snort.1chip.anml",
+      "regex_chain": ["ANMLZoo/Snort/regex/snort.1chip.fix.regex", "ANMLZoo/Snort/regex/snort.1chip.fix.icgrep.regex", "ANMLZoo/Snort/regex/snort.1chip.fix.icgrep.anml.regex", "ANMLZoo/Snort/regex/snort.1chip.fix.icgrep.anml.unique.regex", "ANMLZoo/Snort/regex/snort.1chip.fix.icgrep.anml.unique.regex.clamp"],
+      "experiment_regex": "ANMLZoo/Snort/regex/snort.1chip.fix.icgrep.anml.unique.regex.clamp",
+      "input": "ANMLZoo/Snort/inputs/output100MB.input",
+      "sample_prefix": "snort.1chip.fix.icgrep.anml.unique.regex",
+      "note": "The percentage shards and Pablo IR use the 1864-rule .clamp file although the shard filenames omit .clamp and DepenBit/configs/apps.yaml names the older 1873-rule file."
+    },
+    {
+      "name": "Yara", "bitgen_name": "Yara", "omnibit_name": "Yara",
+      "source_automaton": "AutomataZoo/YARA/benchmarks/YARA_wide/automata/YARA_wide.mnrl",
+      "regex_chain": ["AutomataZoo/YARA/code/YARA_wide_rules.txt", "AutomataZoo/YARA/code/YARA_wide_rules.icgrep.txt", "AutomataZoo/YARA/code/YARA_wide_rules.icgrep.anml.txt", "AutomataZoo/YARA/code/YARA_wide_rules.icgrep.anml.unique.txt"],
+      "experiment_regex": "AutomataZoo/YARA/code/YARA_wide_rules.icgrep.anml.unique.txt",
+      "input": "AutomataZoo/YARA/benchmarks/YARA_wide/inputs/output100MB.input",
+      "sample_prefix": "YARA_wide_rules.icgrep.anml.unique.txt"
+    },
+    {
+      "name": "Bro", "bitgen_name": "Bro217", "omnibit_name": "Bro",
+      "source_automaton": "Regex/Bro217/anml/bro217.anml",
+      "regex_chain": ["Regex/Bro217/regex/bro217.re.regex", "Regex/Bro217/regex/bro217.re.icgrep.regex", "Regex/Bro217/regex/bro217.re.icgrep.anml.regex", "Regex/Bro217/regex/bro217.re.icgrep.anml.unique.regex"],
+      "experiment_regex": "Regex/Bro217/regex/bro217.re.icgrep.anml.unique.regex",
+      "input": "Regex/Bro217/inputs/output100MB.input",
+      "sample_prefix": "bro217.re.icgrep.anml.unique.regex"
+    },
+    {
+      "name": "ExactMatch", "bitgen_name": "ExactMatch", "omnibit_name": "EM",
+      "source_automaton": "Regex/ExactMath/anml/exactmath.anml",
+      "regex_chain": ["Regex/ExactMath/regex/exact-math.conf_300-0.re.regex", "Regex/ExactMath/regex/exact-math.conf_300-0.re.icgrep.regex", "Regex/ExactMath/regex/exact-math.conf_300-0.re.icgrep.anml.regex", "Regex/ExactMath/regex/exact-math.conf_300-0.re.icgrep.anml.unique.regex"],
+      "experiment_regex": "Regex/ExactMath/regex/exact-math.conf_300-0.re.icgrep.anml.unique.regex",
+      "input": "Regex/ExactMath/inputs/output100MB.input",
+      "sample_prefix": "exact-math.conf_300-0.re.icgrep.anml.unique.regex"
+    },
+    {
+      "name": "Ranges1", "bitgen_name": "Ranges1", "omnibit_name": "Ran1",
+      "source_automaton": "Regex/Ranges1/anml/ranges1.anml",
+      "regex_chain": ["Regex/Ranges1/regex/ranges1.conf_300-0.re.regex", "Regex/Ranges1/regex/ranges1.conf_300-0.re.icgrep.regex", "Regex/Ranges1/regex/ranges1.conf_300-0.re.icgrep.anml.regex", "Regex/Ranges1/regex/ranges1.conf_300-0.re.icgrep.anml.unique.regex"],
+      "experiment_regex": "Regex/Ranges1/regex/ranges1.conf_300-0.re.icgrep.anml.unique.regex",
+      "input": "Regex/Ranges1/inputs/output100MB.input",
+      "sample_prefix": "ranges1.conf_300-0.re.icgrep.anml.unique.regex"
+    },
+    {
+      "name": "TCP", "bitgen_name": "TCP", "omnibit_name": "TCP",
+      "source_automaton": "Regex/TCP/anml/tcp.anml",
+      "regex_chain": ["Regex/TCP/regex/ranges05.conf_300-0.re.regex", "Regex/TCP/regex/ranges05.conf_300-0.re.icgrep.regex", "Regex/TCP/regex/ranges05.conf_300-0.re.icgrep.anml.regex", "Regex/TCP/regex/ranges05.conf_300-0.re.icgrep.anml.unique.regex"],
+      "experiment_regex": "Regex/TCP/regex/ranges05.conf_300-0.re.icgrep.anml.unique.regex",
+      "input": "Regex/TCP/inputs/output100MB.input",
+      "sample_prefix": "ranges05.conf_300-0.re.icgrep.anml.unique.regex"
+    }
+  ]
+}

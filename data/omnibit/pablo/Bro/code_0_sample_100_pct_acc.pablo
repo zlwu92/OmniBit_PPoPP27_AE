@@ -1,0 +1,11 @@
+  not_ = (~basis6)
+  not_1 = (~basis5)
+  and_ = (basis7 & not_)
+  and_1 = (basis4 & not_1)
+  or_ = (basis2 | basis3)
+  or_1 = (basis0 | basis1)
+  and_2 = (and_1 & and_)
+  or_2 = (or_1 | or_)
+  not_8 = (~or_2)
+  CC__9 = (and_2 & not_8)
+  output.matches = CC__9

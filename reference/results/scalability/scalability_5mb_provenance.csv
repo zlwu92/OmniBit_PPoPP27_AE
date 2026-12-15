@@ -1,0 +1,11 @@
+app,submission_5mb_gbps,original_current_5mb_gbps,ae_current_5mb_gbps,submission_eta,current_eta,n_words,flags
+Brill,0.111925,0.108197,0.0946662091,2,0,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+CAV,0.845788,3.128,0.984016111,2,50,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+Dotstar,0.310675,2.102,2.42973202,2,20,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+Protomata,0.160508,0.790083,0.573445458,2,20,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+Snort,0.151396,0.410913,1.16336368,2,30,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+Yara,0.239321,1.3794,1.54869987,2,20,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+Bro,2.08297,5.59314,9.89852844,2,40,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+ExactMatch,1.45149,8.36098,9.82573638,2,40,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+Ranges1,0.725098,3.29252,4.1669168,2,30,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None
+TCP,0.752823,3.66303,4.54865232,2,20,156250,--use_interleaved_rewrite_pass --use_rebalance --use_adaptive_cc_store --cc_adaptive_mode None

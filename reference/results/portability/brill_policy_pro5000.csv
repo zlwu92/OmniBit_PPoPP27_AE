@@ -1,0 +1,2 @@
+gpu,app,pct,input_bytes,eta,submitted_input_bytes,submitted_throughput_gbps,submitted_match_count,exact_rerun_throughput_gbps,exact_rerun_memory_gb,exact_rerun_match_count,none_throughput_gbps,none_memory_gb,use_model_throughput_gbps,use_model_memory_gb,match_count,selected_configuration
+NVIDIA RTX PRO 5000 Blackwell,Brill,10,100000000,0,93000000,1.016589,7936793,0.992,41.802,7936793,1.01415,44.9487,0.884,3.598,8533539,none

@@ -1,0 +1,5 @@
+app_name,inputsize,resched_throughput,resched_count,resched_mem_gb,rewrite_throughput,rewrite_count,rewrite_mem_gb,rewrite_rebalance_throughput,rewrite_rebalance_count,rewrite_rebalance_mem_gb,rewrite_rebalance_cc_none_throughput,rewrite_rebalance_cc_none_count,rewrite_rebalance_cc_none_mem_gb,rewrite_rebalance_cc_all_throughput,rewrite_rebalance_cc_all_count,rewrite_rebalance_cc_all_mem_gb,rewrite_rebalance_cc_use_model_throughput,rewrite_rebalance_cc_use_model_count,rewrite_rebalance_cc_use_model_mem_gb,regex_NUM,ir_path
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.553287,4266769,1.44355,N/A,N/A,N/A,N/A,N/A,N/A,10,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.510429,1611469,1.33878,N/A,N/A,N/A,N/A,N/A,N/A,20,../BitGen/.tmp1/samples/Brill/code_0_sample_20_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.471861,174285,1.71713,N/A,N/A,N/A,N/A,N/A,N/A,80,../BitGen/.tmp1/samples/Brill/code_0_sample_80_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.487458,29225,1.31549,N/A,N/A,N/A,N/A,N/A,N/A,100,../BitGen/.tmp1/samples/Brill/code_0_sample_100_pct.pablo

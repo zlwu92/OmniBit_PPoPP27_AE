@@ -1,0 +1,4 @@
+app,input_words,input_bytes,configuration,use_mem_reuse,logical_buffer_count,reused_slot_count,reuse_pool_gb,throughput_gbps,kernel_time_ms,gpu_memory_gb,status
+Brill,3125000,100000000,rewrite,true,4514,649,7.55535,0.404719,247.085,8.55344,ok
+Brill,3125000,100000000,rewrite_partition,true,4230,222,2.58442,0.604417,165.449,3.58251,ok
+Brill,3125000,100000000,full,true,4220,222,2.58442,0.620805,161.081,3.46609,ok

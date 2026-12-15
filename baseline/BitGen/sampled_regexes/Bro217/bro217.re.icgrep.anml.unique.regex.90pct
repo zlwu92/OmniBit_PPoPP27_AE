@@ -1,0 +1,22 @@
+/[tT][eE][mM][pP][lL]=/
+/[tT][eE][mM][pP][lL][aA][tT][eE]=/
+/[tT][eE][mM][pP][lL][aA][tT][eE]=\.\.\//
+/[tT][fF][tT][pP]%20/
+/[tT][fF][tT][pP]\.[eE][xX][eE]/
+/[tT][mM][pP][lL]=/
+/[tT][rR][aA][cC][eE][rR][oO][uU][tT][eE]%20/
+/[tT][rR][aA][nN][sS][fF][eE][rR]-[eE][nN][cC][oO][dD][iI][nN][gG]:/
+/[tT][rR][aA][nN][sS][lL][aA][tT][eE]\x3a [fF]/
+/[tT][yY][pP][eE]=/
+/User-Agent\x3a Java1\.2\.1\x0d\x0a/
+/User-Agent\x3a Webtrends Security Analyzer\x0d\x0a/
+/#userfile_name=.{1}.*\.php/
+/[uU][nN][aA][mM][eE]%20-[aA]/
+/[uU][sS][eE][rR]_[dD][nN][sS][tT][oO][oO][lL][sS]_[aA][dD][mM][iI][nN][iI][sS][tT][rR][aA][tT][oO][rR]=[tT][rR][uU][eE]/
+/[uU][sS][eE][rR]_[lL][oO][gG][gG][eE][dD]_[iI][nN]=[tT][rR][uU][eE]/
+/\/[uU][sS][rR]\/[bB][iI][nN]\/[cC][cC]/
+/\/[uU][sS][rR]\/[bB][iI][nN]\/[cC][hH][sS][hH]/
+/\/[uU][sS][rR]\/[bB][iI][nN]\/[cC][pP][pP]/
+/\/[uU][sS][rR]\/[bB][iI][nN]\/[gG]\+\+/
+/\/[uU][sS][rR]\/[bB][iI][nN]\/[gG][cC][cC]/
+/\/[uU][sS][rR]\/[bB][iI][nN]\/[iI][dD]/

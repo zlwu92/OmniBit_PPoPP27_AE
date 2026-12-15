@@ -1,0 +1,6 @@
+.ropeproject
+C++/src/obj
+C++/*.so
+C++/*.a
+python/*.pyc
+python3/__pycache__

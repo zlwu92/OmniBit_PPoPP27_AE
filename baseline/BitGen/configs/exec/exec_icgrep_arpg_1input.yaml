@@ -1,0 +1,12 @@
+conifg_name: "exec_baseline_1regex_8input"
+
+common_params:
+  # Input
+  input-size: 80000000
+  multi-input: 1
+
+schemes:
+  - name: "icgrep"
+    type: "icgrep"
+    env: "python ${BITGEN_ROOT}/scripts/run_icgrep.py"
+    params:

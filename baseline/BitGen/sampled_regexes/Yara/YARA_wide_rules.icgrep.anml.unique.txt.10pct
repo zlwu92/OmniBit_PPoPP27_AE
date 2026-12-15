@@ -1,0 +1,335 @@
+/__SYSTEM__/
+/Borland/
+/[^0-9a-zA-Z]var lilogo = 'http://content\.linkedin\.com/etc/designs/linkedin/katy/global/clientlibs/img/logo\.png';[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]dark=document\.getElementById\('darkenScreenObject'\); [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]beef\.execute\(function\(\) \{[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]var logo  = 'http://www\.youtube\.com/yt/brand/media/image/yt-brand-standard-logo-630px\.png';[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]description\.text\('Enter your Apple ID e-mail address and password'\);[^0-9a-zA-Z]/
+/sneakydiv\.innerHTML= '<div id=\\"edge\\" '\+edgeborder\+'><div id=\\"window_container\\" '\+windowborder\+ '><div id=\\"title_bar\\" ' \+ti/
+/[^0-9a-zA-Z]var logo  = 'https://www\.yammer\.com/favicon\.ico';[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]beef\.net\.send\('<%= @command_url %>', <%= @command_id %>, 'answer='\+answer\);[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]var title = 'Session Timed Out <img src=\\"' \+ lilogo \+ '\\" align=right height=20 width=70 alt=\\"LinkedIn\\">';[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]var title = 'Session Timed Out <img src=\\"' \+ logo \+ '\\" align=right height=20 width=70 alt=\\"YouTube\\">';[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]var title = 'Session Timed Out <img src=\\"' \+ logo \+ '\\" align=right height=24 width=24 alt=\\"Yammer\\">';[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]var logobox = 'style=\\"border:4px #84ACDD solid;border-radius:7px;height:45px;width:45px;background:#ffffff\\"';[^0-9a-zA-Z]/
+/sneakydiv\.innerHTML= '<br><img src=\\\\''\+imgr\+'\\\\' width=\\\\'80px\\\\' height\\\\'80px\\\\' /><h2>Your session has timed out!</h2><p>For/
+/[^0-9a-zA-Z]inner\.append\(title, description, user,password\);[^0-9a-zA-Z]/
+/sneakydiv\.innerHTML= '<div id=\\"window_container\\" '\+windowborder\+ '><div id=\\"windowmain\\" ' \+windowmain\+ '><div id=\\"title_bar/
+/[^0-9a-zA-Z]answer = document\.getElementById\('uname'\)\.value\+':'\+document\.getElementById\('pass'\)\.value;[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]password\.keydown\(function\(event\) \{[^0-9a-zA-Z]/
+/This program must be run under Win32/
+/This program cannot be run in DOS mode/
+/This program requires Win32/
+/This program must be run under Win64/
+/-LIBGCCW32-EH-3-SJLJ-GTHR-MINGW32/
+/-LIBGCCW32-EH-2-SJLJ-GTHR-MINGW32/
+/-GCCLIBCYGMING-EH-TDM1-SJLJ-GTHR-MINGW32/
+/AutoIt has detected the stack has become corrupt\.\\n\\nStack corruption typically occurs when either the wrong calling convention is used or when the function is called with the wrong number of arguments\.\\n\\nAutoIt supports the __stdcall \(WINAPI\) and __cdecl calling conventions\.  The __stdcall \(WINAPI\) convention is used by default but __cdecl can be used instead\.  See the DllCall\(\) documentation for details on changing the calling convention\./
+/AutoIt Error/
+/Missing right bracket '\)' in expression\./
+/Missing operator in expression\./
+/Unbalanced brackets in expression\./
+/Error parsing function call\./
+/>>>AUTOIT NO CMDEXECUTE<<</
+/#requireadmin/
+/#OnAutoItStartRegister/
+/#notrayicon/
+/Cannot parse #include/
+/ -- terminating\\x0D\\x0A\\x00 -- terminating\\x0A\\x00CRT: \\x00unexpected error\\x00/
+/unhandled exception \(main\)\\x00unhandled exception in thread\\x00unable to create thread\\x00unable to destroy semaphore\\x00/
+/unable to wait on semaphore\\x00unable to post semaphore\\x00unable to init semaphore\\x00unable to unlock mutex\\x00unable to lock mutex\\x00unable to init mutex\\x00/
+/invalid stream lock number\\x00corrupt per-thread data\\x00out of memory\\x00unable to init threads\\x00unable to init HEAP/
+/(X)tremeKeylogger/
+/(X)tremeRAT/
+/(X)TREMEUPDATE/
+/(S)TUBXTREMEINJECTED/
+/(U)nitConfigs/
+/(U)nitGetServer/
+/(U)nitKeylogger/
+/(U)nitCryptString/
+/(U)nitInstallServer/
+/(U)nitInjectServer/
+/(U)nitBinder/
+/(U)nitInjectProcess/
+/XTREME/
+/XTREMEBINDER/
+/STARTSERVERBUFFER/
+/SOFTWARE\\\\XtremeRAT/
+/XTREMEUPDATE/
+/XtremeKeylogger/
+/myversion\|3\.5/
+/xtreme rat/
+/#-@NewLine@-#/
+/pSIL/
+/ESIL/
+/%02X-%02X-%02X-%02X-%02X-%02X/
+/%s, base=0x%p/
+/pid=%d/
+/%s %s/
+/%d\|%d\|%s\|%s\|%s/
+/%s\|1\|%d\|%d\|%d\|%d\|%d\|%s/
+/%d#%s#%s#%s#%d#%s#%s#%d#%s#%s#%s#%s#%d/
+/%s\|1\|%d\|%d\|%d\|%d\|%d\|%s#%s#%s#%s#%d#%d#%d/
+/%s\|0\|%d/
+/%llx/
+/%s -a/
+/z:\\\\Slender\\\\mozart\\\\mozart\\\\Release\\\\mozart\.pdb/
+/NCR SelfServ Platform Remote Monitor/
+/ret\.log/
+/Microsoft Internet Explorer 6\.0/
+/szURL Fail/
+/szURL Successfully/
+/%s&sdate=%04ld-%02ld-%02ld/
+/superhard corp\./
+/microsoft corp\./
+/\[Insert\]/
+/\[Delete\]/
+/\[End\]/
+/!\(\*@\)\(!@KEY/
+/!\(\*@\)\(!@SID=/
+/Services\\\\riodrv32/
+/riodrv32\.sys/
+/svchost\.exe/
+/wuauserv\.dll/
+/arp\.exe/
+/projects\\\\auriga/
+/end      binary output/
+/XriteProcessMemory/
+/IE:Password-Protected sites/
+/pstorec\.dll/
+/zxdosml/
+/get user name error!/
+/get computer name error!/
+/----client system info----/
+/stfile/
+/cmd success!/
+/\*Qd9kdgba33\*%Wkda0Qd3kvn\$\*&><\(\*&%\$E#%\$#1234asdgKNAg@!gy565dtfbasdg/
+/IDR_DATA%d/
+/asdfqwe123cxz/
+/Mode must be 0\(encrypt\) or 1\(decrypt\)\./
+/new_connection_to_bounce\(\):/
+/usage:%s IP port \[proxip\] \[port\] \[key\]/
+/content/
+/title/
+/entry/
+/feed/
+/DownRun success/
+/%s@gmail\.com/
+/<!--%s-->/
+/W4qKihsb\+So=/
+/PoqKigY7ggH\+VcnqnTcmhFCo9w==/
+/8oqKiqb5880/uJLzAsY=/
+/Mozilla4\.0 \(compatible; MSIE 7\.0; Win32\)/
+/Mozilla5\.1 \(compatible; MSIE 8\.0; Win32\)/
+/Delay/
+/Getfile/
+/Putfile/
+/---\[ Virtual Shell\]---/
+/Not Comming From Our Server %s\./
+/Mozilla/4\.0 \(compatible; MSIE 7\.0;\)/
+/KilFail/
+/KilSucc/
+/pkkill/
+/pklist/
+/Kill process success!/
+/Kill process failed!/
+/Sleep success!/
+/based on gloox/
+/glooxtest\.pdb/
+/Send to Server failed\./
+/HandShake with the server failed\. Error:/
+/Decryption Failed\. Context Expired\./
+/Mozilla/4\.0 \(compatible; MSIE8\.0; Windows NT 5\.1\)/
+/!\(\*@\)\(!@PORT!\(\*@\)\(!@URL/
+/MyTmpFile\.Dat/
+/SvcHost\.DLL\.log/
+/Mozilla/4\.0 \(compatible; Windows NT 5\.1; MSIE 7\.0; Trident/4\.0\)/
+/%s\\\\%c%c%c%c%c%c%c/
+/wait:/
+/Dcryption Error! Invalid Character/
+/svcMsn\.dll/
+/RundllInstall/
+/Config service %s ok\./
+/Install an Service hosted by SVCHOST\./
+/The Dll file that to be released\./
+/SYSTEM\\\\CurrentControlSet\\\\Services\\\\/
+/Man,it's me/
+/Oh,shit/
+/Hallelujah/
+/nRet == SOCKET_ERROR/
+/rouji\\\\release\\\\Install\.pdb/
+/rouji\\\\SvcMain\.pdb/
+/miniasp/
+/wakeup=/
+/download ok!/
+/command is null!/
+/device_input\.asp\?device_t=/
+/Mozilla/4\.0 \(compatible; Windows NT 5\.1; MSIE 7\.0\)/
+/name=%s&userid=%04d&other=%c%s/
+/noclient/
+/wait/
+/active/
+/hello/
+/User-Agent: Mozilla/4\.0 \(compatible; MSIE 5\.00; Windows 98\) KSMM/
+/upfileok/
+/upfileer/
+/fxftest/
+/\*\(SY\)# cmd/
+/send = %d/
+/cmd\.exe/
+/\*\(SY\)#/
+/@\*\*\*@\*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@>>>/
+/sleep:/
+/down:/
+/\*========== Bye Bye ! ==========\*/
+/thequickbrownfxjmpsvalzydg/
+/letusgohtppmmv2\.0\.0\.1/
+/Mozilla/4\.0 \(compatible; \)/
+/filestoc/
+/filectos/
+/reshell/
+/postvalue/
+/postdata/
+/postfile/
+/hostname/
+/clientkey/
+/start Cmd Failure!/
+/downloadcopy:/
+/download:/
+/geturl:/
+/1\.234\.1\.68/
+/content=/
+/reqpath=/
+/savepath=/
+/command=/
+/W!r@o#n\$g/
+/KerNel32\.dll/
+/SetElise\.pdb/
+/Eclipse_A/
+/\\\\PJTS\\\\/
+/Eclipse_Client_B\.pdb/
+/XiaoME/
+/SunCloud-Code/
+//uc_server/data/forum\.asp/
+/Serverfile is smaller than Clientfile/
+/\\\\M tools\\\\/
+/MoonDLL/
+/3gZFQOBtY3sifNOl/
+/docbWUWsc2gRMv9HN7TFnvnKcrWUUFdAEem9DkqRALoD/
+/6QVSOZHQPCMc2A8HXdsfuNZcmUnIqWrOIjrjwOeagILnnScxadKEr1H2MZNwSnaJ/
+/MiniAsp\.pdb/
+/device_t=/
+/SLYHKAAY/
+/!@#%\$\^#@!/
+/64\.91\.80\.6/
+/ejlcmbv/
+/bhxjuisv/
+/yqzgrh/
+/uqusofrp/
+/Ljpltmivvdcbb/
+/frfogjviirr/
+/ximhttoskop/
+/!QAZ@WSX/
+/<meta xcd=/
+/%s\?%\.6u/
+/szFileUrl=%s/
+/status=%u/
+/down file success/
+/Mozilla/4\.0 \(compatible; MSIE 6\.0; Win32\)/
+/%s\\\\Attachment\.dat/
+/MyOutlook/
+/mail\.txt/
+/Recv Time:/
+/Subject:/
+/bits\.exe/
+/PDFBROW/
+/Browser\.exe/
+/Protect!/
+/pls give the FULL path/
+/mapi32\.dll/
+/doCompress/
+/getmail\.dll/
+/love/
+/name=\\"GALX\\"/
+/User-Agent: Shockwave Flash/
+/add cookie failed\.\.\./
+/,speed=%f/
+/Y29ubmVjdA/
+/c2xlZXA/
+/cXVpdA/
+/Y21k/
+/dW5zdXBwb3J0/
+/HTTP/1\.0/
+/Content-Type:/
+/IPHONE8\.5\(host:%s,ip:%s\)/
+/SOFTWARE\\\\MICROSOFT\\\\WINDOWS\\\\CURRENTVERSION\\\\RUN/
+/DefWatch\.exe/
+/index1\.html/
+/!@#tiuq#@!/
+/!@#dmc#@!/
+/!@#troppusnu#@!/
+/InprocServer32/
+/HKEY_PERFORMANCE_DATA/
+/<!---\[<if IE 5>\]id=/
+/Fail To Execute The Command/
+/Execute The Command Successfully/
+/GIF89/
+/iniet\.exe/
+/SYSTEM\\\\CurrentControlSet\\\\Services\\\\DEVFS/
+/Device File System/
+/2010QBP/
+/adobe_sl\.exe/
+/URLDownloadToCacheFile/
+/dnsapi\.dll/
+/urlmon\.dll/
+/Ready!/
+/connect ok/
+/WinHTTP 1\.0/
+/<head>/
+/reader_sl\.exe/
+/MS80547\.bat/
+/ADR32/
+/ControlService failed!/
+/3DC76854-C328-43D7-9E07-24BF894F8EF5/
+/HKEY_CURRENT_USER\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run/
+/Hello from MFC!/
+/Microsoft Internet Explorer/
+//Default\.aspx\?INDEX=/
+//Default\.aspx\?ID=/
+/Win32/
+/Accept: text\*/\*/
+/xcmd\.exe/
+/Google\.exe/
+/BUILD ERROR!/
+/SUCCESS!/
+/wild scan/
+/Code too clever/
+/insufficient lookahead/
+/Mozilla/4\.0 \(compatible; MSIE 6\.1; Windows NT 5\.1; SV1\)/
+/Mozilla/5\.0 \(Windows; Windows NT 5\.1; en-US; rv:1\.8\.0\.12\) Firefox/1\.5\.0\.12/
+/VMProtect/
+/http://\[c2_location\]/\[page\]\.html/
+/<!---HEADER ADSPACE style=/
+/ERSVC\.DLL/
+/ntshrui\.dll/
+/%SystemRoot%\\\\System32\\\\/
+/<!--DOCHTML/
+/Mozilla/4\.0 \(compatible; MSIE 6\.0; Windows NT 5\.1\)/
+/Ausov/
+/exception\.\.\./
+/failed\.\.\./
+/opened\.\.\./
+/ISUN32\.EXE/
+/\\\\pipe\\\\ssnp/
+/toobu\.ini/
+/Serverfile is not bigger than Clientfile/
+/URL download success/
+/\\\\XiaoME\\\\SunCloud-Code\\\\moon/
+/URL download success!/
+/Kugoosoft/
+/Modify file failed!! So strange!/
+/Create cmd process failed!/
+/The command has not been implemented!/
+/Runas success!/
+/onec\.php/
+//bin/onec/

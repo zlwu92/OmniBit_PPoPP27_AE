@@ -1,0 +1,22 @@
+/[iI][mM][gG] [sS][rR][cC]=[jJ][aA][vV][aA][sS][cC][rR][iI][pP][tT]/
+/includedir=/
+/INDEX/
+/[jJ][aA][vV][aA][sS][cC][rR][iI][pP][tT]:\/\//
+/[lL][eE][tT][tT][eE][rR]=\.\.\/\.\./
+/[lL][sS]%20-[lL]/
+/[lL][sS][oO][fF]%20/
+/LOCK/
+/logged,true/
+/mask=/
+/[mM][aA][iI][lL]/
+/[mM][aA][iI][lL]%20/
+/[mM][aA][iI][lL][bB][oO][xX]=/
+/[mM][eE][nN][uU][eE]=\.\.\/\.\.\//
+/#name=.*\.\.\/\.\.\//
+/name=\"\xCC\xCC\xCC\xCC\xCC/
+/new XMLHttpRequest\(/
+/next=\.\.\//
+/[nN][aA][mM][eE]=\.\.\//
+/[nN][aA][sS][mM]%20/
+/[nN][cC]%20/
+/[nN][cC]\.[eE][xX][eE]/

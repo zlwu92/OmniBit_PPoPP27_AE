@@ -1,0 +1,335 @@
+/[^0-9a-zA-Z]\\\\Desktop\\\\@ShrugDecryptor@\.lnk[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]mscoree\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Explorer\.exe[^0-9a-zA-Z]/
+/KDSTORAGE/
+/KDSTORAGE_64/
+/KDRUNDRV32/
+/KDRAR/
+/ZxWinDeffContex/
+/Paramore756Contex43/
+/Zw_&one@ldrContext43/
+/[^0-9a-zA-Z]helpldr\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]swma\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]iomus\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]atiml\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]hlpuctf\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]hauthuid\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]rbcon\.ini[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%02d\.%02d\.%02d_%02d\.%02d\.%02d\.%02d\.rem[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Resent[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ocp8\.1[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]KDLLCFX[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]KDLLRUNDRV[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s%s%X[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\\.\\\\GLOBALROOT\\\\Device\\\\\{8EDB44DC-86F0-4E0E-8068-BD2CABA4057A\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Global\\\\\{a07f6ba7-8383-4104-a154-e582e85a32eb\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Missing function %S::#%d[^0-9a-zA-Z]/
+/:\\\\System Volume Information\\\\\{/
+/\\\\\\\\\.\\\\PhysicalDrive%d/
+/\{774476DF-C00F-4e3a-BF4A-6D8618CFA532\}/
+/\{820C02A4-578A-4750-A409-62C98F5E9237\}/
+/\\\\\\\\\.\\\\PhysicalDrive/
+/\\\\\\\\\.\\\\PhysicalDrive0/
+/\\\\\\\\\.\\\\C:/
+/TERMSRV/
+/\\\\admin\$/
+/GetLogicalDrives/
+/GetDriveTypeW/
+/WARNING: DO NOT TURN OFF YOUR PC!/
+/IF YOU ABORT THIS PROCESS/
+/DESTROY ALL OF YOUR DATA!/
+/PLEASE ENSURE THAT YOUR POWER CABLE IS PLUGGED/
+/your important files are encrypted/
+/Your personal installation key/
+/worth of Bitcoin to following address/
+/CHKDSK is repairing sector/
+/Repairing file system on /
+/Bitcoin wallet ID/
+/wowsmith123456@posteo\.net/
+/1Mz7153HMuxXTuR2R1t78mGSdzaAtNbBWX/
+/need dictionary/
+/comspec/
+/OpenProcessToken/
+/CloseHandle/
+/EnterCriticalSection/
+/ExitProcess/
+/GetCurrentProcess/
+/GetProcAddress/
+/LeaveCriticalSection/
+/MultiByteToWideChar/
+/WideCharToMultiByte/
+/WriteFile/
+/CoTaskMemFree/
+/NamedPipe/
+/Sleep/
+/wevtutil cl Setup/
+/wevtutil cl System/
+/wevtutil cl Security/
+/wevtutil cl Application/
+/fsutil usn deletejournal/
+/schtasks /
+//Create /SC /
+/ /TN /
+/at %02d:%02d %ws/
+/shutdown\.exe /r /f/
+/-accepteula -s/
+//node:/
+/process call create/
+/schtasks %ws/Create /SC once /TN \\"\\" /TR \\"%ws\\" /ST %02d:%0/
+/%s \\\\\\\\%s -accepteula -s/
+/process call create \\"C:\\\\Windows\\\\System32\\\\rundll32\.exe \\\\\\"C:\\\\Windows\\\\%s\\\\\\" #1/
+/they have been encrypted\. Perhaps you are busy looking/
+/ASPXSpy/
+/IIS Spy/
+/protected void DGCoW\(object sender,EventArgs e\)/
+/openmydoor/
+/Install service error/
+/start remove service/
+/NdisVersion/
+/Unable to alloc the adapter!/
+/Wait for master fuck/
+/xx\.exe <HOST> <PORT>/
+/chkroot2007/
+/Door is bind on %s/
+/Microsoft\.Exchange\.Clients\.Auth\.dll/
+/Dllshellexc2010/
+/Users\\\\ljw\\\\Documents/
+/please input path/
+/auth\.owa/
+/\\\\DnsTunClient\\\\/
+/\\\\t-DNSTunnel\\\\/
+/xssok\.blogspot/
+/dnstunclient/
+/because of error, can not analysis/
+/can not deal witn the error/
+/the other retun one RST/
+/Coversation produce one error/
+/Program try to use the have deleted the buffer/
+/EFH3 \[HEX\] \[SRCFILE\] \[DSTFILE\]/
+/123\.EXE 123\.EFH/
+/ENCODER: b\[i\]: = /
+/\(LUID ERROR\)/
+/Users\\\\K8team\\\\Desktop\\\\GetPassword/
+/Debug x64\\\\GetPassword\.pdb/
+/Authentication Package:/
+/Authentication Domain:/
+/\* Password:/
+/Primary User:/
+/getuserinfo username/
+/joe@joeware\.net/
+/If \. specified for userid,/
+/Game Over Good Luck By Wind/
+/ReleiceName/
+/jingtisanmenxiachuanxiao\.vbs/
+/Winds Update/
+/gtalklite\.com/
+/computer=%s&lanip=%s&uid=%s&os=%s&data=%s/
+/D13idmAdm/
+/Error: PeekNamedPipe failed with %i/
+/\.dllUT/
+/\.exeUT/
+/\.urlUT/
+/listen SOCKET error\./
+/WSAAsyncSelect SOCKET error\./
+/new SOCKETINFO error!/
+/Http/1\.1 403 Forbidden/
+/Create SOCKET error\./
+/This service can't be stoped\./
+/Provides support for media palyer/
+/CreaetProcess Error/
+/Kill You/
+/%4\.2f GB/
+/Dos Emluator Ver/
+/\\\\PIPE\\\\FASTDOS/
+/FastDos\.cpp/
+/fail,error code = %d\./
+/SAFEPROXY HTServerTimer Quit!/
+/Useage: %s pid/
+/%s PORT\[%d\] TO PORT\[%d\] SUCCESS!/
+/p0: port for listener/
+/\\\\users\\\\whg\\\\desktop\\\\plug\\\\/
+/\[\+Y\] cwnd : %3d, fligth:/
+/\\\\UnitFrmManagerKeyLog\.pas/
+/\\\\UnitFrmManagerRegister\.pas/
+/Input Name\.\.\./
+/New Value#/
+/TThreadRControl\.Execute SEH!!!/
+/\\\\UnitFrmRControl\.pas/
+/OnSocket\(event is error\)!/
+/Make 3F Version Ok!!!/
+/PELEASE DO NOT CHANGE THE DOCAMENT/
+/Press \[Ok\] Continue Run, Press \[Cancel\] Exit/
+/Fail To Load LSASRV/
+/Fail To Search LSASS Data/
+/User Principal/
+/RING RAT Exception/
+/\(can not update server recently\)!/
+/Sucess!/
+/user canceled!/
+/Temp Result File , Change it to where you like/
+/wmiexec/
+/By\. Twi1ight/
+/\[both mode\] ,delay TIME to read result/
+/such as nc\.exe or Trojan/
+/\+\+\+shell mode\+\+\+/
+/win2008 fso has no privilege to delete file/
+/[^0-9a-zA-Z]activedsimp\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]PluginDeflater\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.Deflated[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TestPlugin\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]<a href='http://www\.baidu\.com'>aasd</a>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]89:z89:%r%opw[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Ropopoprstuvwypypop[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]-------- driver start token -------[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]-------- keystart token -------[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\(&\(objectCategory=person\)\(objectClass=user\)\(cn=[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\%ls\\\\root\\\\cimv2[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%4ls%2ls%2ls%2ls%2ls%2ls\.%11l\[0-9\]%1l\[\+-\]%6s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Failed to get remote TCP socket address[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Failed to get 'LPStart' export[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Usage: %ls <logdir> <dll_search_path> <dll_to_load_path> <socket>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Size \(%d\) of remaining capture file is too small to contain a valid header[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Capture header not found at start of buffer[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Usage: %ws <capture_file> <results_prefix>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]slocalhost[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Failed to get connection information\.  Aborting launcher![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Format: <command> <target port> \[lp port\][^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Failure parsing command from %hs:%u: os=%u plugin=%u[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Unable to get TCP listen port: %08x[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]FILE_NAME_CONVERSION\.LOG[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Log file exists\. You must delete it!!![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\\.\\\\pipe\\\\pcheap_reuse[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\*\*\*\* FAILED TO DUPLICATE SOCKET \*\*\*\*[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\*\*\*\* UNABLE TO DUPLICATE SOCKET TYPE %u \*\*\*\*[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]YOU CAN IGNORE ANY 'ServiceEntry returned error' messages after this\.\.\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Copyright \(C\) Microsoft[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]system32\\\\winsrv\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\dllcache\\\\[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SYSTEM\\\\CurrentControlSet\\\\Services\\\\Tcpip\\\\Parameters\\\\Interfaces\\\\%hs[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]----====\*\*\*\* PORT KNOCK TRIGGER BEGIN \*\*\*\*====----[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%ws%03d%ws%wZ[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TCP/IP driver[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\\.\\\\%s:[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\(deleted\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\(&\(objectClass=user\)\(objectCategory=person\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Error in conversion\. SlDecoder\.exe <input filename> <output filename> at command line [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]KeyLogger_Data[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Unable to get -w hash\.  %x[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]!\\"invalid instruction mnemonic constant Id3vil\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Unable to set -w provider\. %x[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Failed to connect to destination - %u[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\* Failed to convert destination address into sockaddr_storage values[^0-9a-zA-Z]/
+/Injection Lib -  /
+/LSADUMP - - ERROR/
+/spanned more than 100 years and ruined three consecutive/
+/NetC\.exe/
+/NetScp/
+/Network Connectivity Module/
+/OSPPSVC/
+/\[Alt\]/
+/<< %s >>:/
+/ABC \( A Big Company \)/
+/[^0-9a-zA-Z]ABC \( A Big Company \)[^0-9a-zA-Z]/
+/ End:\]/
+/Keystrokes typed:/
+/Machine Time:/
+/Text:/
+/Time:/
+/Window title:/
+/&application=/
+/&clipboardtext=/
+/&keystrokestyped=/
+/&link=/
+/&username=/
+/&windowtitle=/
+/=drowssap&/
+/=emitenihcam&/
+/(#)BOT#OpenUrl/
+/(#)BOT#Ping/
+/(#)BOT#RunPrompt/
+/(#)BOT#SvrUninstall/
+/(#)BOT#URLDownload/
+/(#)BOT#URLUpdate/
+/(#)BOT#VisitUrl/
+/(#)BOT#CloseServer/
+/(D)DOSHTTPFLOOD/
+/(D)DOSSYNFLOOD/
+/(D)DOSUDPFLOOD/
+/(A)ctiveOnlineKeylogger/
+/(U)nActiveOnlineKeylogger/
+/(A)ctiveOfflineKeylogger/
+/(U)nActiveOfflineKeylogger/
+/(A)CTIVEREMOTESHELL/
+/(S)UBMREMOTESHELL/
+/(K)ILLREMOTESHELL/
+/MUTEXNAME/
+/NETDATA/
+/[^0-9a-zA-Z]\\\\SystemRoot\\\\System32\\\\hal\.dll[^0-9a-zA-Z]/
+/\\\\\\\\\.\\\\STORAGE#Volume#_\?\?_USBSTOR#Disk&Ven_Kingston&Prod_DataTraveler_2\.0&Rev_PMAP#5B6B098B97BE&0#\{53f56307-b6bf-11d0-94f2-00a0c/
+/[^0-9a-zA-Z]SHELL32\.DLL\.ASLR\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]~WTR4141\.tmp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]~WTR4132\.tmp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]totalcmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]wincmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\{%08x-%08x-%08x-%08x\}[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MRxCls\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MRXNET\.Sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%SystemRoot%\\\\system32\\\\Drivers\\\\mrxsmb\.sys;%SystemRoot%\\\\system32\\\\Drivers\\\\\*\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]<Actions Context=\\"%s\\"><Exec><Command>%s</Command><Arguments>%s,#%u</Arguments></Exec></Actions>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%SystemRoot%\\\\inf\\\\oem7A\.PNF[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%SystemRoot%\\\\inf\\\\mdmcpq3\.PNF[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%SystemRoot%\\\\inf\\\\oem6C\.PNF[^0-9a-zA-Z]/
+/@abf varbinary\(4096\) EXEC @hr = sp_OACreate 'ADODB\.Stream', @aods OUT IF @hr <> 0 GOTO endq EXEC @hr = sp_OASetProperty @/
+/[^0-9a-zA-Z]STORAGE#Volume#1&19f7e59c&0&[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]S7HKIMDX\.DLL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]30\.40\.50\.60:9342[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TbSiaEdJTf9m1uTnpjS\.n9n9M7dZ7FH9JsBARgK[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\)U71UDAU_QU_YU_aU_iU_qU_yU_[^0-9a-zA-Z]/
+/NSFreeDll/
+/dcomnetsrv\.cpp/
+/http://\*:80/W3SVC//
+/https://\*:443/W3SVC//
+/         \(\(\(\(\(                  H/
+/wrapper3/
+/wrapper3 Version 1\.0/
+/FakeFileMaker/
+/AssemblyTitle/
+/Aggressor/
+/pentestscripts/
+/WMIPersistence/
+/ADCollector/
+/MaliciousClickOnceGenerator/
+/directInjectorPOC/
+/AsStrongAsFuck/
+/MagentoScanner/
+/RevengeRAT-Stub-CSsharp/
+/SharPyShell/
+/GhostLoader/
+/DotNetInject/
+/ATPMiniDump/
+/ConfuserEx/
+/SharpBuster/
+/AmsiBypass/
+/Recon-AD/
+/SharpWatchdogs/
+/SharpCat/
+/aspnetcore-bypassing-authentication/
+/K8tools/
+/HTTPSBeaconShell/
+/Ghostpack-CompiledBinaries/
+/metasploit-sharp/
+/trevorc2/
+/petaqc2/
+/NativePayload_DNS2/
+/cve-2017-7269-tool/
+/AggressiveProxy/
+/MSBuildAPICaller/
+/GrayKeylogger/
+/weevely3/
+/FudgeC2/
+/NativePayload_Reverse_tcp/
+/SharpHose/
+/RAT-NjRat-0\.7d-modded-source-code/
+/RdpThief/
+/RunasCs/
+/NativePayload_IP6DNS/

@@ -1,0 +1,410 @@
+/*
+ *  Copyright (c) 2014 International Characters.
+ *  This software is licensed to the public under the Open Software License 3.0.
+ *  icgrep is a trademark of International Characters.
+ */
+
+#include "icgrep.h"
+#include "do_grep.h"
+
+#include <fstream>
+#include <sstream>
+#include <iostream>
+#include <string>
+#include <stdint.h>
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <errno.h>
+#include <sys/types.h>
+#include <sys/stat.h>
+#include <stdexcept>
+
+#include "include/simd-lib/carryQ.hpp"
+#include "include/simd-lib/pabloSupport.hpp"
+#include "include/simd-lib/s2p.hpp"
+#include "include/simd-lib/buffer.hpp"
+
+// mmap system
+#include <sys/mman.h>
+#include <fcntl.h>
+#include <chrono>
+
+
+#define BUFFER_SEGMENTS 15
+#define BUFFER_SIZE (BUFFER_SEGMENTS * SEGMENT_SIZE)
+
+#define BitBlock_declare(name)  BitBlock name
+
+#define ubitblock_declare(name, n) \
+  ubitblock name[n];\
+  do {int i;\
+      for (i = 0; i < n; i++) name[i]._128 = simd<1>::constant<0>();\
+     }\
+  while (0)
+
+BitBlock EOF_mask = simd<1>::constant<1>();
+
+//
+// Write matched lines from a buffer to an output file, given segment
+// scanners for line ends and matches (where matches are a subset of line ends).
+// The buffer pointer must point to the first byte of the segment
+// corresponding to the scanner indexes.   The first_line_start is the
+// start position of the first line relative to the buffer start position.
+// It must be zero or negative;  if negative, the buffer must permit negative
+// indexing so that the lineup to the buffer start position can also be printed.
+// The start position of the final line in the processed segment is returned.
+//
+
+ssize_t GrepExecutor::write_matches(char * buffer, ssize_t first_line_start) {
+
+  ssize_t line_start = first_line_start;
+  size_t match_pos;
+  size_t line_end;
+  while (mMatch_scanner.has_next()) {
+    match_pos = mMatch_scanner.scan_to_next();
+    // If we found a match, it must be at a line end.
+    line_end = mLineBreak_scanner.scan_to_next();
+    while (line_end < match_pos) {
+      line_start = line_end + 1;
+      line_no++;
+      line_end = mLineBreak_scanner.scan_to_next();
+    }
+    if (mShowFileNameOption) {
+      std::cout << mFileName;
+    }
+    if (mShowLineNumberingOption) {
+      std::cout << line_no << ":";
+    }
+    if ((buffer[line_start] == 0xA) && (line_start != line_end)) {
+        // The LF of a CRLF.  Really the end of the last line.  
+        line_start++;
+    }
+    unsigned char end_byte = (unsigned char) buffer[line_end];
+    if (mNormalizeLineBreaksOption) {
+      if (end_byte == 0x85) {
+          // Line terminated with NEL, on the second byte.  Back up 1.
+          line_end--;
+      }
+      else if (end_byte > 0xD) {
+          // Line terminated with PS or LS, on the third byte.  Back up 2.
+          line_end -= 2;
+      }
+      std::cout.write(&buffer[line_start], line_end - line_start);
+      std::cout << std::endl;
+    }
+    else {
+      if (end_byte == 0x0) {
+          // This must be a sentinel byte position at the end of file.
+          // Do not write it.
+          line_end--;
+      }
+      else if (end_byte == 0x0D) {
+          // Check for line_end on first byte of CRLF;  note that to safely
+          // access past line_end, even at the end of buffer, we require the
+          // mmap_sentinel_bytes >= 1.
+          if (buffer[line_end + 1] == 0x0A) { 
+              // Found CRLF; preserve both bytes.
+              line_end++;
+          }
+      }
+      std::cout.write(&buffer[line_start], line_end - line_start + 1);
+    }
+    line_start = line_end + 1;
+    line_no++;
+  }
+  while(mLineBreak_scanner.has_next()) {
+    line_end = mLineBreak_scanner.scan_to_next();
+    line_start = line_end+1;
+    line_no++;
+  }
+  return line_start;
+}
+
+bool GrepExecutor::finalLineIsUnterminated() {
+    return false;
+    // if (mFileSize == 0) return false;
+    // unsigned char end_byte = static_cast<unsigned char>(mFileBuffer[mFileSize-1]);
+    // // LF through CR are line break characters
+    // if ((end_byte >= 0xA) && (end_byte <= 0xD)) return false;
+    // // Other line breaks require at least two bytes.
+    // if (mFileSize == 1) return true;
+    // // NEL  
+    // unsigned char penult_byte = static_cast<unsigned char>(mFileBuffer[mFileSize-2]);
+    // if ((end_byte == 0x85) && (penult_byte == 0xC2)) return false;
+    // if (mFileSize == 2) return true;
+    // // LS and PS
+    // if ((end_byte < 0xA8) || (end_byte > 0xA9)) return true;
+    // return (static_cast<unsigned char>(mFileBuffer[mFileSize-3]) != 0xE2) || (penult_byte != 0x80);
+}
+
+size_t alignToPageSize(size_t size) {
+  size_t pageSize = sysconf(_SC_PAGESIZE);
+  return (size + pageSize - 1) & ~(pageSize - 1);
+}
+
+void expandBufferWithMmap(char *&mFileBuffer, size_t &mFileSize, int n) {
+  if (n <= 0) {
+    std::cerr << "Error: n must be greater than 0.\n";
+    return;
+  }
+  const size_t mmap_sentinel_bytes = 2;
+  size_t newSize = mFileSize * n;
+
+  //   newSize = alignToPageSize(newSize);
+
+  char *newBuffer =
+      (char *)mmap(NULL, newSize + mmap_sentinel_bytes, PROT_READ | PROT_WRITE,
+                   MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
+  if (newBuffer == MAP_FAILED) {
+    std::cerr << "Error: Unable to mmap new buffer with errno " << errno
+              << ".\n";
+    return;
+  }
+
+  for (int i = 0; i < n; ++i) {
+    size_t offset = i * mFileSize;
+    if (offset + mFileSize > newSize) {
+      std::cerr << "Error: Memory copy out of bounds.\n";
+      exit(1);
+    }
+    memcpy(newBuffer + i * mFileSize, mFileBuffer, mFileSize);
+  }
+
+  munmap(mFileBuffer, mFileSize + mmap_sentinel_bytes);
+  mFileBuffer = newBuffer;
+  mFileSize = newSize;
+
+  std::cout << "Buffer expanded to " << n
+            << " times its original size using mmap.\n";
+}
+
+void GrepExecutor::doGrep(const std::string infilename, const int duplicateCount, const int ByteInputstream) {
+
+    struct Basis_bits basis_bits;
+    struct Output output;
+    BitBlock match_vector;
+    BitBlock carry_q[mCarries];
+    BitBlock advance_q[mAdvances];
+    
+    auto pre_start = std::chrono::high_resolution_clock::now(); 
+    mFileName = infilename + ":";
+    
+    size_t match_count = 0;
+    size_t blk = 0;
+    size_t block_base  = 0;
+    size_t block_pos   = 0;
+    size_t chars_avail = 0;
+    ssize_t line_start = 0;
+    line_no = 1;
+
+    match_vector = simd<1>::constant<0>();
+    memset (carry_q, 0, sizeof(BitBlock) * mCarries);
+    memset (advance_q, 0, sizeof(BitBlock) * mAdvances);
+    
+    int fdSrc;
+    struct stat infile_sb;
+    fdSrc = open(infilename.c_str(), O_RDONLY);
+    if (fdSrc == -1) {
+        std::cerr << "Error: cannot open " << infilename << " for processing. Skipped.\n";
+        return;
+    }
+    if (fstat(fdSrc, &infile_sb) == -1) {
+        std::cerr << "Error: cannot stat " << infilename << " for processing. Skipped.\n";
+        return;
+    }
+    if (S_ISDIR(infile_sb.st_mode)) {
+        // Silently ignore directories.
+        // std::cerr << "Error: " << infilename << " is a directory. Skipped.\n";
+        return;
+    }
+
+    if (ByteInputstream > 0 && infile_sb.st_size > ByteInputstream) {
+      mFileSize = ByteInputstream;
+    } else {
+      mFileSize = infile_sb.st_size;
+    }
+
+    // Set 2 sentinel bytes, 1 for possible addition of LF for unterminated last line, 
+    // 1 guard byte.  PROT_WRITE enables writing the sentinel.
+    const size_t mmap_sentinel_bytes = 2;  
+    mFileBuffer = (char *) mmap(NULL, mFileSize + mmap_sentinel_bytes, PROT_READ|PROT_WRITE, MAP_PRIVATE, fdSrc, 0);
+    if (mFileBuffer == MAP_FAILED) {
+        if (errno ==  ENOMEM) {
+            std::cerr << "Error:  mmap of " << infilename << " failed: out of memory\n";
+        }
+        else {
+            std::cerr << "Error: mmap of " << infilename << " failed with errno " << errno << ". Skipped.\n";
+        }
+        return;
+    }
+
+    if (duplicateCount > 1) {
+      expandBufferWithMmap(mFileBuffer, mFileSize, duplicateCount);
+    }
+    auto pre_end = std::chrono::high_resolution_clock::now();
+    auto pre_time = std::chrono::duration_cast<std::chrono::microseconds>(
+                        pre_end - pre_start)
+                        .count();
+    std::cout << "preTime: " << pre_time / 1000.0 << " ms" << std::endl;
+
+    char * buffer_ptr;
+    size_t segment = 0;
+    size_t segment_base = 0;
+    chars_avail = mFileSize;
+
+    auto startTime = std::chrono::high_resolution_clock::now();    
+//////////////////////////////////////////////////////////////////////////////////////////
+// Full Segments
+//////////////////////////////////////////////////////////////////////////////////////////
+
+    while (chars_avail >= SEGMENT_SIZE) {
+
+        segment_base = segment * SEGMENT_SIZE;
+        mLineBreak_scanner.init();
+        mMatch_scanner.init();
+
+        for (blk = 0; blk < SEGMENT_BLOCKS; blk++) {
+            block_base = blk*BLOCK_SIZE + segment_base;
+            s2p_do_block((BytePack *) &mFileBuffer[block_base], basis_bits);
+            mProcessBlockFcn(basis_bits, carry_q, advance_q, output);
+
+            mLineBreak_scanner.load_block(output.LF, blk);
+            mMatch_scanner.load_block(output.matches, blk);
+            if (mCountOnlyOption){
+                if (bitblock::any(output.matches))
+                {
+                    if (bitblock::any(simd_and(match_vector, output.matches))){
+                        match_count += bitblock::popcount(match_vector);
+                        match_vector = output.matches;
+                    }
+                    else
+                    {
+                        match_vector = simd_or(match_vector, output.matches);
+                    }
+                }
+            }
+        }
+
+        buffer_ptr = &mFileBuffer[segment_base];
+
+        if (!mCountOnlyOption) {
+          line_start = write_matches(buffer_ptr, line_start);
+        }
+        segment++;
+        line_start -= SEGMENT_SIZE;  /* Will be negative offset for use within next segment. */
+        chars_avail -= SEGMENT_SIZE;
+    }
+
+//////////////////////////////////////////////////////////////////////////////////////////
+// For the Final Partial Segment.
+//////////////////////////////////////////////////////////////////////////////////////////
+
+    segment_base = segment * SEGMENT_SIZE;
+    int remaining = chars_avail;
+        
+
+    mLineBreak_scanner.init();
+    mMatch_scanner.init();
+
+    /* Full Blocks */
+    blk = 0;
+    while (remaining >= BLOCK_SIZE) {
+        block_base = block_pos + segment_base;
+        s2p_do_block((BytePack *) &mFileBuffer[block_base], basis_bits);
+        mProcessBlockFcn(basis_bits, carry_q, advance_q, output);
+
+        mLineBreak_scanner.load_block(output.LF, blk);
+        mMatch_scanner.load_block(output.matches, blk);
+        if (mCountOnlyOption)
+        {
+            if (bitblock::any(output.matches))
+            {
+                if (bitblock::any(simd_and(match_vector, output.matches)))
+                {
+                    match_count += bitblock::popcount(match_vector);
+                    match_vector = output.matches;
+                }
+                else
+                {
+                    match_vector = simd_or(match_vector, output.matches);
+                }
+            }
+        }
+
+        block_pos += BLOCK_SIZE;
+        remaining -= BLOCK_SIZE;
+        blk++;
+    }
+    block_base = block_pos;
+
+    //Final Partial Block (may be empty, but there could be carries pending).
+    
+    EOF_mask = bitblock::srl(simd<1>::constant<1>(), convert(BLOCK_SIZE-remaining));
+    
+    block_base = block_pos + segment_base;
+    s2p_do_final_block((BytePack *) &mFileBuffer[block_base], basis_bits, EOF_mask);
+
+    if (finalLineIsUnterminated()) {
+        // Add a LF at the EOF position
+        BitBlock EOF_pos = simd_not(simd_or(bitblock::slli<1>(simd_not(EOF_mask)), EOF_mask));
+        //  LF = 00001010  (bits 4 and 6 set).
+        basis_bits.bit_4 = simd_or(basis_bits.bit_4, EOF_pos);
+        basis_bits.bit_6 = simd_or(basis_bits.bit_6, EOF_pos);
+        // Add final sentinel byte so write_matches knows what to do.
+        mFileBuffer[mFileSize] = 0x0;
+    }
+    
+    mProcessBlockFcn(basis_bits, carry_q, advance_q, output);
+
+    auto endTime = std::chrono::high_resolution_clock::now();
+    auto duration = std::chrono::duration_cast<std::chrono::microseconds>(
+                        endTime - startTime)
+                        .count();
+    std::cout << "Time: " << duration / 1000.0 << " ms" << std::endl;
+    std::cout << "Filesize: " << mFileSize << " bytes" << std::endl;
+    if (duration > 0) {
+      std::cout << "Throughput: "
+                << (mFileSize / duration * 1e6 / 1024.0 / 1024.0) << " MB/s"
+                << std::endl;
+    } else {
+      std::cout << "Throughput: -1 MB/s" << std::endl;
+    }
+
+    auto post_start = std::chrono::high_resolution_clock::now();   
+    if (mCountOnlyOption)
+    {
+        match_count += bitblock::popcount(match_vector);
+        if (bitblock::any(output.matches))
+        {
+            match_count += bitblock::popcount(output.matches);
+        }
+        if (mShowFileNameOption) {
+            std::cout << mFileName;
+        }
+        std::cout << "match_count: " << match_count << std::endl;
+    }
+    else
+    {
+        mLineBreak_scanner.load_block(output.LF, blk);
+        mMatch_scanner.load_block(output.matches, blk);
+        blk++;
+        for (int i = blk; i < SEGMENT_BLOCKS; i++)
+        {
+            mLineBreak_scanner.load_block(simd<1>::constant<0>(), i);
+            mMatch_scanner.load_block(simd<1>::constant<0>(), i);
+        }
+        buffer_ptr = &mFileBuffer[segment_base];
+        line_start = write_matches(buffer_ptr, line_start);
+    }
+    auto post_end = std::chrono::high_resolution_clock::now();
+    auto post_time = std::chrono::duration_cast<std::chrono::microseconds>(
+                        post_end - post_start)
+                        .count();
+    std::cout << "postTime: " << post_time / 1000.0 << " ms" << std::endl;
+    
+    munmap((void *) mFileBuffer, mFileSize + mmap_sentinel_bytes);
+    close(fdSrc);
+    
+}

@@ -1,0 +1,16 @@
+system:
+  name: "OmniBit"
+  language: cuda       # target backend: triton or cuda
+  data_type: bitstream       # input dataset type
+  code_type: pablo       # self, pablo
+
+common_params:
+  # Input
+  input-size: 100000000
+
+schemes:
+  - name: "reshed_fuse_o1"
+    env: "python scripts/run_omnibit.py"
+    params:
+      backend: "pybind"
+      block_size: 128

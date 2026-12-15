@@ -1,0 +1,11 @@
+app_name,throughput,sampled,count,input_size,sample_path
+Brill,204.76099117686528,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Brill/brill.1chip.icgrep.anml.unique.regex.10pct
+CAV,476.4114585111936,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/CAV/515_nocounter.1chip.icgrep.anml.unique.regex.10pct
+Dotstar,227.75321201265916,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Dotstar/backdoor_dotstar.1chip.regex.icgrep.anml.unique.pcre.10pct
+Protomata,272.7393962413806,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Protomata/2340sigs.1chip.icgrep.anml.unique.regex.10pct
+Snort,184.6444804949252,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Snort/snort.1chip.fix.icgrep.anml.unique.regex.10pct
+Yara,115.38572876813974,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Yara/YARA_wide_rules.icgrep.anml.unique.txt.10pct
+Bro217,2802.590041612857,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Bro217/bro217.re.icgrep.anml.unique.regex.10pct
+ExactMatch,699.9595031429861,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/ExactMatch/exact-math.conf_300-0.re.icgrep.anml.unique.regex.10pct
+Ranges1,810.1967079828098,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/Ranges1/ranges1.conf_300-0.re.icgrep.anml.unique.regex.10pct
+TCP,727.7840710075047,10pct,,100000000,/mnt/stor1/wzl/bitstream/BitGen/sampled_regexes/TCP/ranges05.conf_300-0.re.icgrep.anml.unique.regex.10pct

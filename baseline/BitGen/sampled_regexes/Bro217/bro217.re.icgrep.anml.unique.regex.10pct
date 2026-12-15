@@ -1,0 +1,22 @@
+/.{0,1}GET x HTTP\/1\.0/
+/.{0,1}[sS][eE][aA][rR][cC][hH]/
+/%20-[dD][iI][sS][pP][lL][aA][yY]%20/
+/%7cadmin/
+/\/[aA][lL][bB][uU][mM]\.[pP][lL]/
+/<[aA]:[pP][rR][oO][pP][fF][iI][nN][dD]/
+/[aA][rR][tT][iI][cC][lL][eE]=\.\.\/\.\.\//
+/[aA][uU][tT][hH][oO][rR][iI][zZ][aA][tT][iI][oO][nN]:/
+/[AA][uU][tT][hH][oO][rR][iI][zZ][aA][tT][iI][oO][nN]: [bB][aA][sS][iI][cC] [tT][eE][rR][bB][uU][fF]9[bB][bB][mM]9[uU][eE][wW]1[vV][dD][xX][mM]6[tT][gG][rR][hH][cC][fF][bB][hH][cC]3[nN]3[bB]3[jJ][kK][xX][zZ][eE]=/
+/#[aA][uU][tT][hH][oO][rR][iI][zZ][aA][tT][iI][oO][nN]: [bB][aA][sS][iI][cC] [^\x0A]{512}/
+/admin_root=http/
+/ae9f86d6beaa3f9ecb9a5b7e072a4138/
+/Authorization: Basic OmFkbWlu/
+/b2inc/
+/b2inc=http/
+/[bB][aA][sS][iI][cC]/
+/\/[bB][iI][nN]\/[cC][hH][mM][oO][dD]/
+/\/[bB][iI][nN]\/[eE][cC][hH][oO]/
+/\/[bB][iI][nN]\/[kK][iI][lL][lL]/
+/\/[bB][iI][nN]\/[mM][aA][iI][lL]/
+/[bB][iI][nN]\/[nN][aA][sS][mM]/
+/\/[bB][iI][nN]\/[pP][iI][nN][gG]/

@@ -1,0 +1,22 @@
+/query=%00/
+/REVLOG/
+/[rR][cC][mM][dD]\.[eE][xX][eE]/
+/[rR][eE][dD][iI][rR][eE][cC][tT]=[hH][tT][tT][pP]/
+/[rR][eE][fF]%3[cC][sS][cC][rR][iI][pP][tT]%20[lL][aA][nN][gG][uU][aA][gG][eE]%3[dD]%22[jJ][aA][vV][aA][sS][cC][rR][iI][pP][tT]/
+/[rR][eE][pP][lL][yY]_[mM][eE][sS][sS][aA][gG][eE]_[aA][tT][tT][aA][cC][hH]=/
+/[rR][mM]%20/
+/#SEARCH \/ HTTP\/1\.1\x0d\x0aHost\x3a.{0,251}\x0d\x0a\x0d\x0a/
+/Server\[path\]=http/
+/setauth=/
+/setup=/
+/#show=.{1}.*\.\.\/\.\./
+/#s_key=.*'.{1}.*'.*'/
+/[sS][aA][mM]\._/
+/<[sS][cC][rR][iI][pP][tT]>/
+/[sS][eE][cC][uU][rR][eE]_[sS][iI][tT][eE], [oO][kK]/
+/[sS][qQ][sS][pP][eE][lL][lL]_[aA][pP][pP]\[/
+/template=\.\.\/\.\.\/\.\.\//
+/template=http/
+/TRACE/
+/[tT][cC][lL][sS][hH]8%20/
+/[tT][eE][lL][nN][eE][tT]\.[eE][xX][eE]/

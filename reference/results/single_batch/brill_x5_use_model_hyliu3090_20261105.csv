@@ -1,0 +1,11 @@
+app_name,inputsize,resched_throughput,resched_count,resched_mem_gb,rewrite_throughput,rewrite_count,rewrite_mem_gb,rewrite_rebalance_throughput,rewrite_rebalance_count,rewrite_rebalance_mem_gb,rewrite_rebalance_cc_none_throughput,rewrite_rebalance_cc_none_count,rewrite_rebalance_cc_none_mem_gb,rewrite_rebalance_cc_all_throughput,rewrite_rebalance_cc_all_count,rewrite_rebalance_cc_all_mem_gb,rewrite_rebalance_cc_use_model_throughput,rewrite_rebalance_cc_use_model_count,rewrite_rebalance_cc_use_model_mem_gb,regex_NUM,ir_path
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.568073,4266769,1.44355,10,../BitGen/.tmp1/samples/Brill/code_0_sample_10_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.531198,1611469,1.33878,20,../BitGen/.tmp1/samples/Brill/code_0_sample_20_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.523637,1892233,1.43191,30,../BitGen/.tmp1/samples/Brill/code_0_sample_30_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.495617,3868318,1.44355,40,../BitGen/.tmp1/samples/Brill/code_0_sample_40_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.534125,727233,1.4028,50,../BitGen/.tmp1/samples/Brill/code_0_sample_50_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.491708,90600,1.51922,60,../BitGen/.tmp1/samples/Brill/code_0_sample_60_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.521417,1199150,1.32713,70,../BitGen/.tmp1/samples/Brill/code_0_sample_70_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.485446,174285,1.71713,80,../BitGen/.tmp1/samples/Brill/code_0_sample_80_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.496285,974625,1.31549,90,../BitGen/.tmp1/samples/Brill/code_0_sample_90_pct.pablo
+Brill,1562500,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0.499675,29225,1.31549,100,../BitGen/.tmp1/samples/Brill/code_0_sample_100_pct.pablo

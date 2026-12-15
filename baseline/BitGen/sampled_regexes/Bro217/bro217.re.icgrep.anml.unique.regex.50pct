@@ -1,0 +1,22 @@
+/[fF][iI][lL][eE][nN][aA][mM][eE]=\*\.[eE][xX][eE]/
+/[fF][iI][lL][eE][nN][aA][mM][eE]=\*\.[iI][dD][cC]/
+/[fF][nN][aA][mM][eE]=/
+/[fF][oO][rR][mM]=/
+/[fF][tT][pP]\.[eE][xX][eE]/
+/file=\.\.\//
+/forum=\.\.\/\.\./
+/ForumLang=\.\.\//
+/GET \/ HTTP\/1\.1\x0d\x0a\x0d\x0a/
+/GETPROPERTIES/
+/[gG]\+\+%20/
+/[gG][cC][cC]%20-[oO]/
+/\/[gG][wW][wW][eE][bB]\.[eE][xX][eE]/
+/hdr=\//
+/HEAD\/\.\//
+/\.[hH][tT][aA][cC][cC][eE][sS][sS]/
+/\.[hH][tT][pP][aA][sS][sS][wW][dD]/
+/\/[hH][tT][tT][pP]\/1\./
+/http:\/\//
+/HTTP\/1\.1\x0aContent-type\x3a text\/xml\x0aHOST\x3a.+Accept\x3a \x2a\/\x2a\x0aTranslate\x3a f\x0aContent-length\x3a5276\x0a\x0a/
+/[iI][cC][aA][tT][cC][oO][mM][mM][aA][nN][dD]=/
+/;[iI][dD]/

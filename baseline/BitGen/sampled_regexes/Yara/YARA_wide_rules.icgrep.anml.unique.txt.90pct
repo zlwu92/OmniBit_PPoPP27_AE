@@ -1,0 +1,335 @@
+/[^0-9a-zA-Z]nameserver 8\.8\.8\.8\\nnameserver 8\.8\.4\.4\\n[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Telnet Range %d->%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mirai Range %d->%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[Updating\] \[%s:%s\][^0-9a-zA-Z]/
+/[^0-9a-zA-Z]rm -rf /tmp/\* /var/\* /var/run/\* /var/tmp/\*[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\x1B\[96m\[DEVICE\] \\x1B\[97mConnected[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MIRAITEST[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TELNETTEST[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]UPDATE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]PHONE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]RANGE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]KILLATTK[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]STD[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]BCM[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]NETIS[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]FASTLOAD[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]vulcan\.sh[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Vulcan[^0-9a-zA-Z]/
+/sys_write/
+/sys_getdents/
+/sys_getdents64/
+/sys_getpgid/
+/sys_getsid/
+/sys_setpgid/
+/sys_kill/
+/sys_tgkill/
+/sys_tkill/
+/sys_sched_setscheduler/
+/sys_sched_setparam/
+/sys_sched_getscheduler/
+/sys_sched_getparam/
+/sys_sched_setaffinity/
+/sys_sched_getaffinity/
+/sys_sched_rr_get_interval/
+/sys_wait4/
+/sys_waitid/
+/sys_rt_tgsigqueueinfo/
+/sys_rt_sigqueueinfo/
+/sys_prlimit64/
+/sys_ptrace/
+/sys_migrate_pages/
+/sys_move_pages/
+/sys_get_robust_list/
+/sys_perf_event_open/
+/sys_uname/
+/sys_unlink/
+/sys_unlikat/
+/sys_rename/
+/sys_read/
+/kobject_del/
+/list_del_init/
+/inet_ioctl/
+/set_fs_root/
+/set_fs_pwd/
+/__virt_addr_valid/
+/init_task/
+/init_fs/
+/bad_file_ops/
+/bad_file_aio_read/
+/security_ops/
+/default_security_ops/
+/audit_enabled/
+/commit_creds/
+/prepare_kernel_cred/
+/ptmx_fops/
+/node_states/
+/[^0-9a-zA-Z]listen above[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]familycould cost[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]USER_PRIV_GUEST[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]USER_PRIV_ADMIN[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]USER_PRIV_USER[^0-9a-zA-Z]/
+/000004b0/
+/Microsoft Corporation/
+/[^0-9a-zA-Z]www\.thepiratebay\.org[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mozilla/4\.0 \(compatible; MSIE 7\.0; Windows NT 5\.2; SV1\)[^0-9a-zA-Z]/
+/NTLM/
+/533D9226E4C1CE0A9815DBEB19235AE4/
+/X-TS-Rule-Name: %s/
+/X-TS-Rule-PatternID: %u/
+/X-TS-BotID: %s/
+/X-TS-Domain: %s/
+/X-TS-SessionID: %s/
+/X-TS-Header-Cookie: %S/
+/X-TS-Header-Referer: %S/
+/X-TS-Header-AcceptEncoding: %S/
+/X-TS-Header-AcceptLanguage: %S/
+/X-TS-Header-UserAgent: %S/
+/_hvnc_init@4/
+/_hvnc_uninit@0/
+/_hvnc_start@8/
+/_hvnc_stop@0/
+/_hvnc_wait@0/
+/_hvnc_work@0/
+/nspr4\.dll/
+/chrome\.dll/
+/Internet Explorer/
+/Firefox/
+/Chrome/
+/D19FC0FB14BE23BCF35DA427951BB5AE/
+/url_loader=%S/
+/url_webinjects=%S/
+/url_tokenspy=%S/
+/file_webinjects=%S/
+/moneyparser\.enabled=%u/
+/enable_luhn10_post=%u/
+/insidevm_enable=%u/
+/disable_antivirus=%u/
+/[^0-9a-zA-Z]\\\\Libraries\\\\fireeye\.vbs&[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]mailto:Mohammed\.sarah@gratner\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]mailto:Tarik\.Imam@gartner\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]2dy53My5vcmcvMjAw[^0-9a-zA-Z]/
+/IP_PADDING_DATA/
+/PORT_NUM/
+/[^0-9a-zA-Z]k\.conectionapis\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]key=%s&host_name=%s&cpu_count=%d&os_type=%s&core_count=%s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]id=%d&result=%s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]rtime[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]down[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]cmd[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]0 \*/6 \* \* \* root[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/etc/cron\.d/httpsd[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]cat /proc/cpuinfo \|grep processor\|wc -l[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/api[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/tmp/\.httpslog[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/\.httpsd[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/tmp/\.httpsd[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/tmp/\.httpspid[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/tmp/\.httpskey[^0-9a-zA-Z]/
+/Neo,welcome to the desert of real\./
+/(C)onnected/
+/(S)end/
+/(D)ownloadData/
+/(D)eleteSubKey/
+/(O)SFullName/
+/(n)etsh firewall/
+/(c)md\.exe \/k ping 0 & del/
+/(c)md\.exe \/c ping 127\.0\.0\.1 & del/
+/(c)md\.exe \/c ping 0 -n 2 & del/
+/netsh firewall add allowedprogram /
+/SEE_MASK_NOZONECHECKS/
+/\[TAP\]/
+/ & exit/
+/md\.exe /k ping 0 & del /
+/cmd\.exe /c ping 127\.0\.0\.1 & del/
+/cmd\.exe /c ping/
+/Connected/
+/DeleteSubKey/
+/OSFullName/
+/Send/
+/DownloadData/
+/netsh firewall/
+/cmd\.exe /k ping 0 & del/
+/[^0-9a-zA-Z]LiveUpdater\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%d -> %d \(default\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s%s%s=%d,%s=%d,%s=%d,[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]UPDATE_ID[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]2008R2[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%02d\.%04d\.%s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]rundll32\.exe \\"%s\\",#1[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]IgfxUpt\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Intel\(R\) Common User Interface[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Intel Integrated Graphics Updater[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\"http://fw\.ddosprotected\.eu:80 /opts resolv=drfx\.chickenkiller\.com\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Acer LiveUpdater[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]RtlUpd\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]RtlUpd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Driver Update and remove for Windows x64 or x86_32[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Realtek HD Audio Update and remove driver Tool[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Error executing CreateProcess\(\)!![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]cmdcmdline[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Process %d terminated[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Process is not running any more[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]javacpl\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Windows NT Version %lu\.%lu[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Usage: destination \[reference\][^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.com;\.exe;\.bat;\.cmd[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]cmdextversion[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Invalid pid \(%s\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\"%s\\" /K %s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Error setting %s \(%s\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Failed to build full directory path[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%-8s %-3s  %\*s %s  %s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] %%%c in \(%s\) do [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://get\.adobe\.com/flashplayer/[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]xxxxxxxxxxxxxxxxxxxx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] Player Installer/Uninstaller[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Adobe Flash Plugin Updater[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]uSOFTWARE\\\\Adobe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%d -> %d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MIIBCgKCAQEAxP/VqKc0yLe9JhVqFMQGwUITO6WpXWnKSNQAYT0O65Cr8PjIQInTeHkXEjfO2n2JmURWV/uHB0ZrlQ/wcYJBwLhQ9EqJ3iDqmN19Oo7NtyEUmbYmopcqYLIBZzQ2ZTK0A2DtX4GRKxEEFLCy7vP12EYOPXknVy/mf0JFWixz29QiTf5oLu15wVLONCuEibGaNNpgqCXsPwfITDbDDmdrRIiUEUw6o3pt5pNOskfOJbMan2TZu[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.3ds\.7z\.accdb\.ai\.asp\.aspx\.avhd\.back\.bak\.c\.cfg\.conf\.cpp\.cs\.ctl\.dbf\.disk\.djvu\.doc\.docx\.dwg\.eml\.fdb\.gz\.h\.hdd\.kdbx\.mail\.mdb\.msg\.nrg\.ora\.ost\.ova\.ovf\.pdf\.php\.pmf\.ppt\.pptx\.pst\.pvi\.py\.pyc\.rar\.rtf\.sln\.sql\.tar\.vbox\.vbs\.vcb\.vdi\.vfd\.vmc\.vmdk\.vmsd\.vmx\.vsdx\.vsv\.work\.xls[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]wowsmith123456posteo\.net\.[^0-9a-zA-Z]/
+/I'm KeepRunner!/
+/I'm Updater!/
+/Starting Download\.\.\./
+/Download Complete!/
+/Running New Agent and terminating updater!/
+/Can't Run downloaded file!/
+/Retrying download and run!/
+/Can't init Client\./
+/Client initialised -/
+/Client not found!/
+/Client signed\./
+/GetClientData/
+/&counter=/
+/&agent_file_version=/
+/&agent_id=/
+/mac_address=/
+/Getting Attachments/
+/public_name/
+/Yor agent id =/
+/Yor agent version =/
+/Last agent version =/
+/Agent is last version\./
+/Updating Agent/
+/Terminating RunKeeper/
+/Terminating RunKeeper: Done/
+/[^0-9a-zA-Z]sshkeypairgen\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CryptoNarDecryptor\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Do not delete this file, else the decryption process will be broken[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Decryption process failed[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]johnsmith987654@tutanota\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Decryption process will start soon[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DecryptionProcessProgressBar[^0-9a-zA-Z]/
+/\\\\globalroot\\\\systemroot\\\\system32\\\\tasks\\\\/
+/<RunLevel>HighestAvailable</RunLevel>/
+/[^0-9a-zA-Z]msimghlp\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]srservice[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSIMGHLP\.DLL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSXIML\.DLL[^0-9a-zA-Z]/
+/0x97A168D9697D40DD/
+/0x7CF812296CCC68D5/
+/0x652CB1CEFF1C0A00/
+/0x27595F1F74B55278/
+/0xD290626C85FB1CE3/
+/0x409C7A89CFF0A727/
+/ST234LMUV56CklAopq78Brstuvwxyz01NOPQRmGHIJKWXYZabcdefgDEFhijn9\+//
+/[^0-9a-zA-Z]https://www\.baidu\.com/s\?ie=utf-8&f=8&rsv_bp=0&rsv_idx=1&tn=baidu&wd=ip138[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CloudRun\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SaberSvcB\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SaberSvc\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SaberSvcW\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]tianshiyed@iaomaomark1#23mark123tokenmarkqwebjiuga664115[^0-9a-zA-Z]/
+/SaberSvc\.exe/
+/[^0-9a-zA-Z]BBB\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]AAA\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]NXKILL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]localspn\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]NTscan\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]NTscan Microsoft [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]BitLocker\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SERVICECORE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SHARECONTROL[^0-9a-zA-Z]/
+/MAX_NOTES/
+/src/MacGyver/javacard/Header\.cap/
+/src/MacGyver/javacard/Directory\.cap/
+/src/MacGyver/javacard/Applet\.cap/
+/src/MacGyver/javacard/Import\.cap/
+/src/MacGyver/javacard/ConstantPool\.cap/
+/src/MacGyver/javacard/Class\.cap/
+/src/MacGyver/javacard/Method\.cap/
+/delete -AID 315041592e5359532e4444463031/
+/install -file MacGyver\.cap -nvDataLimit 1000 -instParam 00 -priv 4/
+/-mac_key 404142434445464748494a4b4c4d4e4f/
+/-enc_key 404142434445464748494a4b4c4d4e4f/
+/api\.box\.com/oauth2/token/
+/upload\.box\.com/api/2\.0/files/content/
+/api\.pcloud\.com/uploadfile\?path=%s&filename=%s&nopartial=1/
+/cloud-api\.yandex\.net/v1/disk/resources/download\?path=%s/
+/def_%s\.jpg/
+/pho_%s_%d\.jpg/
+/login=%s&password=%s&login_submit=Authorizing/
+/Set-Cookie:\\\\b\*\{\.\+\?\}\\\\n/
+/charset=\{\[A-Za-z0-9\\\\-_\]\+\}/
+/test123/
+/test456/
+/test789/
+/testdomain\.com/
+/ping -n 30 127\.0\.0\.1 >nul/
+/[^0-9a-zA-Z]\\\\\?\?\\\\%s\\\\System32\\\\%s\.exe[^0-9a-zA-Z]/
+/IWHBWWHVCIDBRAFUASIIWURRTWRTIBIVJDGWTRRREFDEAEBIAEBJGGCSVUHGVJUHADIEWAFGWADRUWDTJBHTSITDVVBCIDCWHRHVTDVCDESTHWSUAEHGTWTJWFIRTBRB/
+/[^0-9a-zA-Z]UFWYNYNTS[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\\?\\\\ElRawDisk[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]g\\\\system32\\\\[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ztvttw[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]IUTLOM[^0-9a-zA-Z]/
+/\\\\#\{9A6DB7D2-FECF-41ff-9A92-6EDA696613DF\}#/
+/\\\\#\{8A6DB7D2-FECF-41ff-9A92-6EDA696613DE\}#/
+/[^0-9a-zA-Z]RawDiskSample\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]RawDisk Driver\. Allows write access to files and raw disk sectors for user mode applications in Windows 2000 and later\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]elrawdsk\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\DosDevices\\\\ElRawDisk[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]greensky27\.vicp\.net[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]serch\.vicp\.net[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]greensky27\.vicp\.net\.as[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]greensky27\.vcip\.net[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]pnoc-ec\.vicp\.net[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]aseanph\.vicp\.net[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]pnoc\.vicp\.net[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]dMozilla/4\.0 \(compatible; MSIE 6\.0;Windows NT 5\.0; \.NET CLR 1\.1\.4322\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Accept-Language:En-us/r/n[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Office Start\.lnk[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\MSN Talk Start\.lnk[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mozilla/4\.0 \(compatible; MSIE 6\.0; Windows NT 5\.0; \.NET CLR 1\.1\.4322\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%USERPROFILE%\\\\Application Data\\\\Mozilla\\\\Firefox\\\\Profiles[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Content-Type:application/x-www-form-urlencoded/r/n[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Hello World![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Accept-Encoding:gzip,deflate/r/n[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%02d-%02d-%02d %02d:%02d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WininetMM Version 1\.0[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WININETMM[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DRIVE_RAMDISK[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]:SeDebugPrivilege[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WinMM Version 1\.0[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\*Can't Get[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\explorer\\\\User Shell Folders[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]network\.proxy\.ssl[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]update\.hancominc\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WUSER32\.DLL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%d\|%s\|%04d/%02d/%02d %02d:%02d:%02d\|%ld\|%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]HttpBrowser/1\.0[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\config\.ini[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]r%\.\*s\(%d\)%s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] %s CRC [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Email: blacksplitn@gmail\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]User-Agent:[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]www\.example\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SELECT UNICODE\(SUBSTRING\(\(system_user\),\{0\},1\)\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Bienvenue dans un processus distant[^0-9a-zA-Z]/
+/Format d'appel invalide : addLogonSession \[idSecAppHigh\] idSecAppLow Utilisateur/
+/[^0-9a-zA-Z]SECURITY\\\\Policy\\\\Secrets[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Injection de donn[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TSETPASSWORDFORM[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TGETNTUSERNAMEFORM[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TPORTFORM[^0-9a-zA-Z]/

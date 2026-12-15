@@ -1,0 +1,335 @@
+/CRC16_CCITT_x1D0F/
+/CRC16_CCITT[^_]/
+/sh\.pyc/
+/ FAILURE/
+/symbol table/
+/inject\.bin/
+/imain\.bin/
+/[^0-9a-zA-Z]BX-Proxy-Manual-Auth[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]X-HTTP-Attempts[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]@CommandLineMode[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]X-Retry-After[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\tempvxd\.vxd\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\UserProfile\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s--%s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Run File Success![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DRIVE_REMOTE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ProxyEnable[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\cmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Repeat last find command\)Replace specific text with different text[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]l\\\\Processor\(0\)\\\\% Processor Time[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Self Process[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Default Process[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Star Polk\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]185\.100\.84\.134[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]58\.49\.58\.58[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]218\.1\.98\.203[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]187\.33\.33\.8[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]185\.86\.148\.227[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]45\.32\.129\.185[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]23\.227\.196\.217[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]pagemgr\.exe[^0-9a-zA-Z]/
+/\\\\\\\\\.\\\\pipe\\\\NamePipe_MoreWindows/
+/RedLeavesCMDSimulatorMutex/
+/\(NT %d\.%d Build %d\)/
+/Mozilla/4\.0 \(compatible; MSIE 8\.0; Windows NT 6\.1; WOW64; Trident/4\.0; SLCC2; \.NET CLR 2\.0\.50727; \.NET CLR 3\.5\.30729; \.NET CLR 3\.0\.30729; \.NET4\.0C; \.NET4\.0E\)/
+/__data/
+/__serial/
+/__upt/
+/__msgid/
+/__msgid=/
+/__serial=/
+/OnlineTime=/
+/clientpath=/
+/serverpath=/
+/[^0-9a-zA-Z]Cannot create folder %sDCRC failed in the encrypted file %s\. Corrupt file or wrong password\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WinRAR self-extracting archive[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%TEMP%\\\\HID[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s\\\\hid\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s\\\\SOUNDMAN\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\"%s\\\\SOUNDMAN\.exe\\" %d %d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s\\\\HID\.dllx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Copyright \? 2008[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Device Protect Application[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Elevation:Administrator!new:\{3ad05575-8857-4850-9277-11b85bdb8e09\}[^0-9a-zA-Z]/
+/Elevation:Administrator!new:/
+/[^0-9a-zA-Z]\\\\sysprep\\\\sysprep\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\sysprep\\\\CRYPTBASE\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\sysprep[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]dropper, Version 1\.0[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]dropper[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DROPPER[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]About dropper[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft Windows Manager Utility[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Copyright \(C\) Microsoft Corporation\.  All rights reserved\.\(C\) 2012[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DRIVERS\\\\ipinip\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%SystemRoot%\\\\System32\\\\wiaservc\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft Chart ActiveX Control[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSChartCtrl\.ocx[^0-9a-zA-Z]/
+/>process isn't exist</
+/shell\\\\open\\\\command=\\"System Volume Information\\\\USBGuard\.exe\\" install/
+/User-Agent: Mozilla/5\.0 \(Windows NT 6\.; WOW64; rv:20\.0\) Gecko/20100101 Firefox/20\.0/
+/webhp\?rel=psy&hl=7&ai=/
+/PhysicalDrive%d/
+/wevtutil clear-log/
+/vssadmin delete shadows/
+/AGlobal\\\\23d1a259-88fa-41df-935f-cae523bab8e6/
+/Global\\\\07fd3ab3-0724-4cfd-8cc2-60c0e450bb9a/
+/\.exe\.sys\.drv\.doc\.docx\.xls\.xlsx\.mdb\.ppt\.pptx\.xml\.jpg\.jpeg\.ini\.inf\.ttf/
+/\.dll\.exe\.xml\.ttf\.nfo\.fon\.ini\.cfg\.boot\.jar/
+/\.crt\.bin\.exe\.db\.dbf\.pdf\.djvu\.doc\.docx\.xls\.xlsx\.jar\.ppt\.pptx\.tib\.vhd\.iso\.lib\.mdb\.accdb\.sql\.mdf\.xml\.rtf\.ini\.cf g\.boot\.txt\.rar\.msi\.zip\.jpg\.bmp\.jpeg\.tiff/
+/%ls_%ls_%ls_%d\.~tmp/
+/dll\.dll/
+/Init1/
+/netui\.dll/
+/https://www\.google\.com/url\?sa=/
+/&rct=/
+/&q=&esrc=/
+/&source=/
+/&cd=/
+/&ved=/
+/&url=/
+/&ei=/
+/&usg=/
+/&bvm=/
+/QFj/
+/bv\.81/
+/a\.exe/
+/Can anyone test/
+/I m in computer class now/
+/test335\.txt/
+/Keystrokes/
+/Screenshots/
+/SYSOCMGR\.EXE/
+/System stand-alone Optional Component Manager/
+/Lacy\.exe/
+/Bldg Chive Duel Rip Query/
+/CompanyName/
+/ProductVersion/
+/IDR_VERSION1/
+/LookFor/
+/VS_VERSION_INFO/
+/2\.0\.1\.0/
+/C:\\\\lZbvnoVe\.exe/
+/2\.0\.1\.7/
+/VFileInfo/
+/FFFF04E3/
+/IDI_ICON5/
+/[^0-9a-zA-Z]&Enter password for the encrypted file:[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]wmic nteventlog where filename=\\"SecEvent\\" call cleareventlog[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]del %Temp%\\\\\*\.exe %Temp%\\\\\*\.dll %Temp%\\\\\*\.bat %Temp%\\\\\*\.ps1 %Temp%\\\\\*\.cmd /f /q[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mozilla/4\.0 \(compatible; MSIE 8\.0; Windows NT 5\.1; SV1; \.NET CLR 2\.0\.50727\.42\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://www\.msftncsi\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]net use \| find /i \\"c\$\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] /del /y & [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\auto\.cfg[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/ncsi\.txt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Dcmd /c[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/PROXY[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.http_port\\", [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.autoconfig_url\\", \\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.proxy[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.no_proxies_on\\", \\"[^0-9a-zA-Z]/
+/Insta11 Microsoft/
+/[^0-9a-zA-Z]ncnfloc\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Network Configuration Locator[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]xpsmngr\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]XPS Manager[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]rseceng\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Remote Security Engine[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Default user[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSAOSSPC\.DLL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSAOSSPC[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]AOL Security Package[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]AOL Client for 32 bit platforms[^0-9a-zA-Z]/
+/Firefox does not have any profiles, has it ever been launched\?/
+/Firefox is not installed, or the install path could not be located/
+/No installs of firefox recorded in its key\./
+/\{0\}\\\\\\\\FileZilla\\\\\\\\recentservers\.xml/
+/\{1\}\{0\}Cookie Name: \{2\}\{0\}Value: \{3\}\{0\}Path/
+/\[PRIVATE KEY LOCATION: \\\\\\"\{0\}\\\\\\"\]/
+/[^0-9a-zA-Z]WindowsSysUtility - Unicode[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msiexec\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]system32\\\\icacls\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/C /Q /grant [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]taskhost\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]shutdown\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.exe\.sys\.drv\.doc\.docx\.xls\.xlsx\.mdb\.ppt\.pptx\.xml\.jpg\.jpeg\.ini\.inf\.ttf[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%ls_%ls_%ls_%d\.~tmp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]USB MDM Driver[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] AMD IDE driver[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SessionEnv[^0-9a-zA-Z]/
+/\\\\DosDevices\\\\\{C9059FFF-1C49-4445-83E8-/
+/\\\\Device\\\\\{C9059FFF-1C49-4445-83E8-/
+/\\\\DbxUpdateET\\\\/
+/\\\\DbxUpdateBT\\\\/
+/\\\\DbxUpdate\\\\/
+/IconCacheEt\.dat/
+/IconConfigEt\.dat/
+/\\x00\\x00ERXXXXXXX\\x00\\x00/
+/\\x00\\x00111\\x00\\x00/
+/\\x00\\x00ETUN\\x00\\x00/
+/\\x00\\x00ER\\x00\\x00/
+/[^0-9a-zA-Z]adobeincorp\.com[^0-9a-zA-Z]/
+/User-Agent: Mozilla/5\.0 \(Windows NT 6\.2; WOW64; rv:20\.0\) Gecko/20100101 Firefox//
+/User-Agent: Mozilla/5\.0 \(Windows NT 6\.; WOW64; rv:20\.0\) Gecko/20100101 Firefox/2/
+/[^0-9a-zA-Z]C:\\\\Windows\\\\System32\\\\cmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Danderspritz[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DanderSpritz[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]PeddleCheap[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ChimneyPool Addres[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mcl_NtElevation[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mcl_NtNativeApi[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mcl_ThreatInject[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Mcl_NtMemory[^0-9a-zA-Z]/
+/VIRTUAL/
+/vmware/
+/VirtualBox/
+/SbieDll\.dll/
+/--donate-level=/
+/\\\\nuR\\\\noisreVtnerruC\\\\swodniW\\\\tfosorciM\\\\erawtfoS/
+/\(ext8,ext16,ex32\) type \$c7,\$c8,\$c9/
+/\(never used\) type \$c1/
+//create /f /sc ONLOGON /RL HIGHEST /tn \\"'/
+/\\"' /tr \\"'/
+/Antivirus/
+/Pastebin/
+/HWID/
+/Installed/
+/Pong/
+/Performance/
+/[^0-9a-zA-Z]WUAUCLT\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft Corporation\. All rights reserved\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft Windows Operating System[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft\(R\) Windows\(R\) Operating System[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msupdate\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msupdater32\.exe[^0-9a-zA-Z]/
+/_msupdate_/
+//kies/
+/[^0-9a-zA-Z]msupdate[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Automatic Updates[^0-9a-zA-Z]/
+/Wating/
+/Reamin/
+/laptos/
+/CN=SolarWinds-Orion/
+/\\\\CredentialStorage\\\\SolarWindsDatabaseAccessCredential/
+/\\\\KeyStorage\\\\CryptoHelper\\\\default\.dat/
+/\\\\Orion\\\\SWNetPerfMon\.DB/
+/\\\\Orion\\\\RabbitMQ\\\\\.erlang\.cookie/
+/[^0-9a-zA-Z]encryptedkey[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]protectiontype[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CredentialProperty[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]passwordhash[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]credentialtype[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]passwordsalt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Usage: %s[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[ -s secret \][^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[ -p port \][^0-9a-zA-Z]/
+/[^0-9a-zA-Z]socket[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]connect[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]alarm[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]dup2[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]execl[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]openpty[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]putenv[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]setsid[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ttyname[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]waitpid[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]HISTFIL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TERML[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/bin/sh[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Command line port scanner[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]sl\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Foundstone Inc\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] 2002 Foundstone Inc\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Wang Products[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ssh\([^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\)\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]IEXT2_IDC_HORZLINEMOVECURSOR[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]msctls_progress32[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Golden Fox[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Syn Scan Port[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CZ88\.NET[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]LScanPort[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]LScanPort Microsoft[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]www\.yupsoft\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\(http://www\.eyuyan\.com\)[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]1433[^0-9a-zA-Z]/
+/1433V/
+/[^0-9a-zA-Z]ReactOS Command Processor[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Copyright \(C\) 1994-1998 Tim Norman and others[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Eric Kohl and others[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ReactOS Operating System[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]BETAsupport@snadboy\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]support@snadboy\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]cmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ReactOS Development Team[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Insecure\.Org[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Copyright \(c\) Insecure\.Com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]BypassUacDLL\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Win7ElevateDLL[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]BypassUacDLL[^0-9a-zA-Z]/
+/Wole32\.dll/
+/System32\\\\migwiz/
+/System32\\\\migwiz\\\\CRYPTBASE\.dll/
+/BypassUac/
+/[^0-9a-zA-Z]ph4nt0m[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]JoHor_Posts_Killer[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ExeMiniDownload\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]360EntCall\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Same port used for two different protocols:[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.share = %S - %S[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]szj1230@yesky\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MailTo:szj1230@yesky\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]software\\\\microsoft\\\\internet explorer\\\\typedurls[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TELNET \[host \[port\]\][^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TELNET\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft\(R\) Windows\(R\) Millennium Operating System[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Software\\\\Microsoft\\\\Telnet[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Executes Command Remotely[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]XYZCmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]No Client Software[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]FileSpy\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Not for distribution without the authors permission[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Utility to split and rejoin files\.0[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Copyright \(c\) Angus Johnson 2001-2002[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SplitJoin[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]EMAIL:haoq@neusoft\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]QQ2000b\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WINDSHELL STUDIO\[WINDSHELL [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]RangeScan\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]RangeScan[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ASPACK\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CLOSEDFOLDER[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ASPack compressor[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://go\.163\.com/sdemo[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Player\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://www\.BaiXue\.net \([^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TFTPD32 -- [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Edit The Content Of Cookie [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]AntiyPorts\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]AntiyPorts MFC Application[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]<P><H3>Account Information</H3><PRE>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s's password is %s</H3>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s's password is blank</H3>[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Glass2k\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://www\.brigsoft\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ArtTray Version 1\.0 [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]STUB32\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]STUB\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]1996 InstallShield Software Corporation[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]fscan\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]PipeCmd\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]PIPECMDSRV[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]LScanPort\.EXE[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]www\.honker8\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]www\.hf110\.com[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]LScanPort Microsoft [^0-9a-zA-Z]/
+/[^0-9a-zA-Z]L-ScanPort2\.0 CooFly[^0-9a-zA-Z]/
+/System32\\\\lsass\.exe/
+/[^0-9a-zA-Z]mimikatz\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\]X86Instruction->OperandSize >= Operand->Length[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]mhook\\\\disasm-lib\\\\disasm\.c[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]mhook\\\\disasm-lib\\\\disasm_x86\.c[^0-9a-zA-Z]/
+/Ezcob/
+/[^0-9a-zA-Z]/usr/bin/python[^0-9a-zA-Z]/

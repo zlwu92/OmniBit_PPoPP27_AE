@@ -1,0 +1,335 @@
+/Run the command normally \(without code injection\)/
+/[^0-9a-zA-Z]Inject file copy && elevate command[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://www\.pretentiousname\.com/misc/win7_uac_whitelist2\.html[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]For injection, pick any unelevated Windows process with ASLR on:[^0-9a-zA-Z]/
+/\\\\cmd\.exe/
+/runas/
+/explorer\.exe/
+/Couldn't load kernel32\.dll/
+/CRYPTBASE\.dll/
+/shell32\.dll/
+/[^0-9a-zA-Z]UACMe injected, Fubuki at your service\.[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%temp%\\\\Hibiki\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\[UCM\] Cannot write to the target process memory\.[^0-9a-zA-Z]/
+/D:\(A;;GA;;;WD\)/
+/[^0-9a-zA-Z]%systemroot%\\\\system32\\\\sysprep\\\\sysprep\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/c wusa %ws /extract:%%windir%%\\\\system32[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]MSVCR120D\.dll[^0-9a-zA-Z]/
+/SeTcbPrivilege/
+/winsta0\\\\default/
+/[^0-9a-zA-Z]PowerShellRunner\.dll[^0-9a-zA-Z]/
+/C:\\\\WINDOWS\\\\system32\\\\sysprep\\\\cryptbase\.dll/
+/ProbeScriptFint/
+/<br>UserName&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: /
+/<br>PC&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: /
+/<br>OS&nbsp;Full&nbsp;Name&nbsp;&nbsp;: /
+/<br>OS&nbsp;Platform&nbsp;&nbsp;&nbsp;: /
+/<br><span style=font-style:normal;text-decoration:none;text-transform:none;color:#FF0000;><strong>\[clipboard\]</strong></span>/
+/180\.150\.228\.102/
+/Upload failed! \[Remote error code:/
+/GDGSYDLYR_%/
+/TEMP/
+/Lorem ipsum dolor sit amet, consecteteur adipiscing elit/
+/CmdProcessExited/
+/rootDir/
+/DllRegisterServer/
+/GetNativeSystemInfo/
+/[^0-9a-zA-Z]SELECT \* FROM Win32_Process[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CurrentVersion\\\\Uninstall\\\\avast[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\[^0-9a-zA-Z]/
+//c ping -n 1 www\.google/
+/[^0-9a-zA-Z]\\\\Registry\\\\Machine\\\\System\\\\ControlSet00%d\\\\services\\\\ndisk\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Registry\\\\Machine\\\\System\\\\ControlSet00%d\\\\Enum\\\\Root\\\\LEGACY_NDISK\.SYS[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Driver\\\\DeepFrz[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Microsoft Kernel Disk Manager[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ndisk\.sys[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Device\\\\MSH4DEV1[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\DosDevices\\\\MSH4DEV1[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]built by: WinDDK[^0-9a-zA-Z]/
+/\- (C)hecking components/
+/\- (A)ctivating hiding system/
+/(f)ully operational/
+/\- Browser activity \(FF\)/
+/\- Browser activity \(IE\)/
+/\[Unable to deploy\]/
+/\[The system is already monitored\]/
+/(E)ngine started/
+/(R)unning in background/
+/(L)ocking doors/
+/(R)otors engaged/
+/(I)\'m going to start it/
+/Starting upgrade\!/
+/(I)\'m going to start the program/
+/(i)s it ok\?/
+/(C)lick to start the program/
+/(U)pdJob/
+/(U)pdTimer/
+/(O)wning PCI bus/
+/(F)ormatting bios/
+/(P)lease insert a disk in drive A:/
+/(U)pdating CPU microcode/
+/(N)ot sure what's happening/
+/(L)ook ma, no thread id\! \\\\o\//
+/[^0-9a-zA-Z]Microsoft\? Windows\? Operating System[^0-9a-zA-Z]/
+/Dtl\.dat/
+/utd_CE31/
+/[^0-9a-zA-Z]SYS_BASCON\.COM[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.pcmp[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.pcmi[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.pcmt[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\.cin[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]101\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Crash101\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]104\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Crash104\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]61850\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Crash61850\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]OPCClientDemo\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]OPC[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CrashOPCClientDemo\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]D2MultiCommService\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CrashD2MultiCommService\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]61850\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]OPC\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]haslo\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]haslo\.dat[^0-9a-zA-Z]/
+/IEC-104 client: ip=%s; port=%s; ASDU=%u/
+/ MSTR ->> SLV/
+/ MSTR <<- SLV/
+/Unknown APDU format !!!/
+/iec104\.log/
+/\$this\.Icon/
+/\{11111-22222-20001-00001\}/
+/Ancestor for '%s' not found/
+/Control-C hit/
+/SETTINGS/
+/HawkEyeKeylogger/
+/099u787978786/
+/HawkEye_Keylogger/
+/holdermail\.txt/
+/wallet\.dat/
+/Keylog Records/
+/<!-- do not script -->/
+/\\\\pidloc\.txt/
+/BSPLIT/
+/BATScripting/
+/FBqINhRdpgnqATxJ\.html/
+/magic_key/
+/We Control Your Digital World/
+/RC4Initialize/
+/RC4Decrypt/
+/SMARTLOGS/
+/RUNPE/
+/b\.Resources/
+/CLIENTINFO\*/
+/Invalid Webcam Driver Download URL, or Failed to Download File!/
+/Proactive Anti-Malware has been manually activated!/
+/REMOVEGUARD/
+/C0n1f8/
+/Luminosity/
+/LuminosityCryptoMiner/
+/MANAGER\*CLIENTDETAILS\*/
+/dickcursor\.cur/
+/\{0\}\|\{1\}\|\{2\}/
+/Miner: Failed to Inject\./
+/Started GPU Mining on:/
+/BK: Hard Bot Killer Ran Successfully!/
+/Uploaded Keylogs Successfully!/
+/No Slowloris Attack is Running!/
+/An ARME Attack is Already Running on/
+/Proactive Bot Killer Enabled!/
+/PlasmaRAT/
+/AntiEverything/
+/holderwb\.txt/
+/There is a file attached to this email/
+/screens\\\\screenshot/
+/Disablelogger/
+/clearie/
+/clearff/
+/emails should be sent to you shortly/
+/jagex_cache\\\\regPin/
+/open=Sys\.exe/
+/PredatorLogger/
+/EncryptedCredentials/
+/Predator Pain/
+/SpyTheSpy/
+/wireshark/
+/apateDNS/
+/Unknown/
+/stub\.exe/
+/set cdaudio door closed/
+/Chating With >> \[~Hacker~\]/
+/ftp://\{0\}@\{1\}/
+/SELECT \* FROM moz_logins/
+/SELECT \* FROM moz_disabledHosts/
+/DynDNS\\\\Updater\\\\config\.dyndns/
+/\|BawaneH\|/
+/[^0-9a-zA-Z]Coded By M3[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Stub Undetector M3[^0-9a-zA-Z]/
+/www\.webmenegatti\.com\.br/
+/[^0-9a-zA-Z]M3n3gatt1[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]TheMisterFUD[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]M3n3gatt1hack3r[^0-9a-zA-Z]/
+/C:\\\\Users\\\\Berg Silva\\\\Desktop\\\\/
+/[^0-9a-zA-Z]URLDownloadToFileA 0, \\"https://dl\.dropbox\.com/u/105015858/nome\.exe\\", \\"c:\\\\nome\.exe\\", 0, 0[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] Process\.Start \(Path\.GetTempPath\(\) & \\"name\\" & \\"\.exe\\"\) 'start server baixado[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]FileDelete\(@TempDir & \\"\\\\nome\.exe\\"\) ;Deleta o Arquivo para que possa ser executado normalmente[^0-9a-zA-Z]/
+/[^0-9a-zA-Z] Lib \\"\\\\WINDOWS\\\\system32\\\\UsEr32\.dLl\\"[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\$Directory = @TempDir & \\"\\\\nome\.exe\\" ;Define a variavel[^0-9a-zA-Z]/
+/https://dl\.dropbox\.com/u/105015858/
+/Microsoft-Windows-Security-Auditing/
+/4688/
+/Windows\\\\System32\\\\regsvr32\.exe/
+/4689/
+/Windows\\\\System32\\\\mshta\.exe/
+/Windows\\\\System32\\\\WindowsPowerShell\\\\v1\.0\\\\powershell\.exe/
+/Windows\\\\System32\\\\wbem\\\\WmiPrvSE\.exe/
+/eisableCMD/
+/%WINDOWS_COPYRIGHT%/
+/Cmd\.Exe/
+/Windows Command Processor/
+/%s&%s&%s&%s/
+/%s\\\\%s/
+/[^0-9a-zA-Z]WarOnPostRedirect[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]WarnonZoneCrossing[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\^\^\^\^\^[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]IEharden[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]DEPOff[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ShownVerifyBalloon[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]IEHardenIENoWarn[^0-9a-zA-Z]/
+/SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Svchost/
+/[^0-9a-zA-Z]netsvcs[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%SystemRoot%\\\\System32\\\\svchost\.exe -k netsvcs[^0-9a-zA-Z]/
+/myWObject/
+//de/
+//sn/
+//sbn/
+//list/
+//enum/
+//save/
+//ao/
+//sl/
+//v or /t is null/
+/2007/
+/2010/
+/2010sp1/
+/2010sp2/
+/2013/
+/2013sp1/
+/base\.dll/
+/Config loaded/
+/Config parsed/
+/storage uploader/
+/updater/
+/keylogger/
+/Screenshot/
+/sqlite found & start collectiong data/
+/Machine info collected/
+/browser ok/
+/messenger ok/
+/vpn ok/
+/ftp client ok/
+/ftp server ok/
+/rdp ok/
+/kerio ok/
+/skype ok/
+/serialize data ok/
+/Keylogged/
+/[^0-9a-zA-Z]Java Security Plugin[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]%s\\\\%s\\\\%s\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Sun Java Security Plugin[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Internet Explorer\\\\iexplore\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ASijnoKGszdpodPPiaoaghj8127391[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]svchost\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]clconfig\.dll[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]ASLIiasiuqpssuqkl713h[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]loadso[^0-9a-zA-Z]/
+/\\nuname -a\\n\\n/
+//dev/shm/\.x11\.id/
+/LxMain64/
+/# \\\\u@\\\\h:\\\\w \\\\\$ /
+/0123456789abcdefghijklmnopqrstuvwxyz/
+/0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ/
+/[^0-9a-zA-Z]ret %d[^0-9a-zA-Z]/
+/uname -a\\n\\n/
+//proc/%u/cmdline/
+//proc/self/exe/
+/cp -a %s %s/
+/[^0-9a-zA-Z]/dev/pts/4[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]/tmp/1408\.log[^0-9a-zA-Z]/
+/USB/
+/RAM/
+/SHARE/
+//s /u/
+/bcdedit -set testsigning/
+/update\.microsoft\.com/
+/_crt_debugger_hook/
+/ue8G5/
+/NET/
+/\\\\\\\\\.\\\\pipe\\\\%s/
+/\.dat/
+/CONNECT %s:%d/
+/\\\\Device\\\\/
+/-%s-%04d/
+/-%04d/
+/FAL/
+/OK/
+/2\.03/
+/XXXXXXXXXXXXXXX/
+/Dom4!nUserP4ss/
+/273ce6-b29f-90d618c0/
+/[^0-9a-zA-Z]Ace123dx[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Ace123dxl![^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Ace123dx!@#x[^0-9a-zA-Z]/
+//Catelog/login1\.asp/
+/~DFTMP\$\$\$\$\$\.1/
+/GET /Query\.asp\?loginid=/
+/LoadConfigFromReg failded/
+/LoadConfigFromBuildin success/
+//photoe/photo\.asp HTTP/
+/POST /photos/photo\.asp/
+/PCC_IDENT/
+/[^0-9a-zA-Z]\\\\\\\\\.\\\\pipe\\\\usbpcex%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\\\\\.\\\\pipe\\\\usbpcg%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\?\?\\\\pipe\\\\usbpcex%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\\?\?\\\\pipe\\\\usbpcg%d[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Registry\\\\User\\\\%s\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Internet Settings[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Registry\\\\Machine\\\\SYSTEM\\\\CurrentControlSet\\\\Control\\\\WMI[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]\\\\Driver\\\\nsiproxy[^0-9a-zA-Z]/
+/FileVersion/
+/AutoIt v3 Script: 3, 3, 8, 1/
+/[^0-9a-zA-Z]PGPsdkDriver[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]jpeg1x32[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]SkypeIE6Plugin[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]CDllUninstall[^0-9a-zA-Z]/
+/cgi-bin/commcgi\.cgi/
+/Group/
+/Install/
+/Bn/
+/linkconf\.net/
+/redirserver\.net/
+/swupdt\.com/
+/mitb\.poisonAnchor/
+/this\.request\(this\.httpproto/
+/beef\.logger\.get_dom_identifier/
+/return \(!!window\.opera/
+/history\.pushState\(\{ Be:\\"EF\\" \}/
+/window\.navigator\.userAgent\.match\(/Opera\\\\/9\\\\\.80\.\*Version\\\\/10\\\\\./\)/
+/window\.navigator\.userAgent\.match\(/Opera\\\\/9\\\\\.80\.\*Version\\\\/11\\\\\./\)/
+/window\.navigator\.userAgent\.match\(/Avant TriCore/\)/
+/window\.navigator\.userAgent\.match\(/Iceweasel/
+/mitb\.sniff\(/
+/Method XMLHttpRequest\.open override/
+/\.browser\.hasWebSocket/
+/\.mitb\.poisonForm/
+/resolved=require\.resolve\(file,cwd\|\|/
+/if \(document\.domain == domain\.replace\(/\(\\\\r\\\\n\|\\\\n\|\\\\r\)/gm/
+/beef\.net\.request/
+/uagent\.search\(engineOpera\)/
+/mitb\.sniff/
+/beef\.logger\.start/
+/[^0-9a-zA-Z]LogonUI\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://tempacc11vl\.000webhostapp\.com/[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]Shortcut for @ShrugDecryptor@\.exe[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]C:\\\\Users\\\\[^0-9a-zA-Z]/
+/[^0-9a-zA-Z]http://clients3\.google\.com/generate_204[^0-9a-zA-Z]/

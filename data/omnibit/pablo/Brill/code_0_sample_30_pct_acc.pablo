@@ -1,0 +1,310 @@
+  not_4 = (~basis3)
+  or_ = (basis6 | basis7)
+  or_1 = (basis4 | basis5)
+  and_ = (basis2 & not_4)
+  or_2 = (basis0 | basis1)
+  not_9 = (~or_2)
+  or_3 = (or_1 | or_)
+  not_10 = (~or_3)
+  and_1 = (and_ & not_9)
+  CC__20 = (and_1 & not_10)
+  not_11 = (~basis6)
+  not_15 = (~basis0)
+  and_3 = (basis7 & not_11)
+  not_16 = (~or_1)
+  and_5 = (basis1 & not_15)
+  and_6 = (and_3 & not_16)
+  and_7 = (and_5 & and_)
+  CC__61 = (and_7 & and_6)
+  and_9 = (basis6 & basis7)
+  and_10 = (basis2 & basis3)
+  and_12 = (and_9 & not_16)
+  and_13 = (and_5 & and_10)
+  CC__73 = (and_13 & and_12)
+  and_16 = (basis4 & basis5)
+  and_18 = (and_16 & and_9)
+  CC__2f = (and_1 & and_18)
+  or_7 = (basis2 | basis3)
+  or_9 = (or_2 | or_7)
+  not_31 = (~or_9)
+  or_11 = (basis5 | or_)
+  or_12 = (basis5 | basis6)
+  not_32 = (~or_12)
+  sel = (basis4 ? not_32 : or_11)
+  and_21 = (sel & not_31)
+  or_14 = (or_2 | basis2)
+  not_37 = (~or_14)
+  or_15 = (basis5 | and_9)
+  and_23 = (basis4 & or_15)
+  or_16 = (basis3 | and_23)
+  and_24 = (or_16 & not_37)
+  or_17 = (and_21 | and_24)
+  or_21 = (basis3 | or_3)
+  and_25 = (basis2 & or_21)
+  or_22 = (basis1 | and_25)
+  and_26 = (or_22 & not_15)
+  CC__1_9_b_1f_21_7f = (or_17 | and_26)
+  not_43 = (~basis2)
+  and_27 = (basis3 & not_43)
+  and_29 = (and_5 & and_27)
+  CC__50 = (and_29 & not_10)
+  CC__53 = (and_29 & and_12)
+  not_56 = (~or_7)
+  and_41 = (and_5 & not_56)
+  CC__4f = (and_41 & and_18)
+  not_59 = (~basis4)
+  not_63 = (~or_)
+  and_43 = (basis5 & not_59)
+  and_45 = (and_43 & not_63)
+  CC__44 = (and_41 & and_45)
+  adv = pablo.Advance(CC__20, 1)
+  m = (adv & CC__61)
+  adv1 = pablo.Advance(m, 1)
+  m1 = (adv1 & CC__73)
+  adv2 = pablo.Advance(m1, 1)
+  m2 = (adv2 & CC__2f)
+  adv3 = pablo.Advance(m2, 1)
+  test = adv3
+  accum = adv3
+  while test:
+    m3 = (test & CC__1_9_b_1f_21_7f)
+    adv4 = pablo.Advance(m3, 1)
+    not_119 = (~accum)
+    and_72 = (adv4 & not_119)
+    Next(test) = and_72
+    or_49 = (adv4 | accum)
+    Next(accum) = or_49
+
+  lowerbound = (accum & CC__20)
+  adv5 = pablo.Advance(lowerbound, 1)
+  test1 = adv5
+  accum1 = adv5
+  while test1:
+    m4 = (test1 & CC__20)
+    adv6 = pablo.Advance(m4, 1)
+    not_120 = (~accum1)
+    and_73 = (adv6 & not_120)
+    Next(test1) = and_73
+    or_50 = (adv6 | accum1)
+    Next(accum1) = or_50
+
+  lowerbound1 = (accum1 & CC__1_9_b_1f_21_7f)
+  adv7 = pablo.Advance(lowerbound1, 1)
+  test2 = adv7
+  accum2 = adv7
+  while test2:
+    m5 = (test2 & CC__1_9_b_1f_21_7f)
+    adv8 = pablo.Advance(m5, 1)
+    not_121 = (~accum2)
+    and_74 = (adv8 & not_121)
+    Next(test2) = and_74
+    or_51 = (adv8 | accum2)
+    Next(accum2) = or_51
+
+  m6 = (accum2 & CC__20)
+  test3 = adv
+  accum3 = adv
+  while test3:
+    m7 = (test3 & CC__1_9_b_1f_21_7f)
+    adv10 = pablo.Advance(m7, 1)
+    not_122 = (~accum3)
+    and_75 = (adv10 & not_122)
+    Next(test3) = and_75
+    or_52 = (adv10 | accum3)
+    Next(accum3) = or_52
+
+  m8 = (accum3 & CC__2f)
+  adv11 = pablo.Advance(m8, 1)
+  m9 = (adv11 & CC__50)
+  adv12 = pablo.Advance(m9, 1)
+  m10 = (adv12 & CC__50)
+  adv13 = pablo.Advance(m10, 1)
+  m11 = (adv13 & CC__53)
+  adv14 = pablo.Advance(m11, 1)
+  m12 = (adv14 & CC__53)
+  advance = pablo.Advance(m12, 1)
+  lowerbound2 = (advance & CC__20)
+  adv15 = pablo.Advance(lowerbound2, 1)
+  test4 = adv15
+  accum4 = adv15
+  while test4:
+    m13 = (test4 & CC__20)
+    adv16 = pablo.Advance(m13, 1)
+    not_123 = (~accum4)
+    and_76 = (adv16 & not_123)
+    Next(test4) = and_76
+    or_53 = (adv16 | accum4)
+    Next(accum4) = or_53
+
+  lowerbound3 = (accum4 & CC__1_9_b_1f_21_7f)
+  adv17 = pablo.Advance(lowerbound3, 1)
+  test5 = adv17
+  accum5 = adv17
+  while test5:
+    m14 = (test5 & CC__1_9_b_1f_21_7f)
+    adv18 = pablo.Advance(m14, 1)
+    not_124 = (~accum5)
+    and_77 = (adv18 & not_124)
+    Next(test5) = and_77
+    or_54 = (adv18 | accum5)
+    Next(accum5) = or_54
+
+  lowerbound4 = (adv & CC__1_9_b_1f_21_7f)
+  adv19 = pablo.Advance(lowerbound4, 1)
+  test6 = adv19
+  accum6 = adv19
+  while test6:
+    m15 = (test6 & CC__1_9_b_1f_21_7f)
+    adv20 = pablo.Advance(m15, 1)
+    not_125 = (~accum6)
+    and_78 = (adv20 & not_125)
+    Next(test6) = and_78
+    or_55 = (adv20 | accum6)
+    Next(accum6) = or_55
+
+  lowerbound5 = (accum6 & CC__20)
+  adv21 = pablo.Advance(lowerbound5, 1)
+  test7 = adv21
+  accum7 = adv21
+  while test7:
+    m16 = (test7 & CC__20)
+    adv22 = pablo.Advance(m16, 1)
+    not_126 = (~accum7)
+    and_79 = (adv22 & not_126)
+    Next(test7) = and_79
+    or_56 = (adv22 | accum7)
+    Next(accum7) = or_56
+
+  test8 = accum7
+  accum8 = accum7
+  while test8:
+    m17 = (test8 & CC__1_9_b_1f_21_7f)
+    adv23 = pablo.Advance(m17, 1)
+    not_127 = (~accum8)
+    and_80 = (adv23 & not_127)
+    Next(test8) = and_80
+    or_57 = (adv23 | accum8)
+    Next(accum8) = or_57
+
+  m18 = (accum8 & CC__2f)
+  adv24 = pablo.Advance(m18, 1)
+  m19 = (adv24 & CC__50)
+  adv25 = pablo.Advance(m19, 1)
+  m20 = (adv25 & CC__50)
+  adv26 = pablo.Advance(m20, 1)
+  m21 = (adv26 & CC__53)
+  adv27 = pablo.Advance(m21, 1)
+  m22 = (adv27 & CC__53)
+  advance2 = pablo.Advance(m22, 1)
+  alt = (accum5 | advance2)
+  lowerbound6 = (alt & CC__20)
+  adv28 = pablo.Advance(lowerbound6, 1)
+  test9 = adv28
+  accum9 = adv28
+  while test9:
+    m23 = (test9 & CC__20)
+    adv29 = pablo.Advance(m23, 1)
+    not_128 = (~accum9)
+    and_81 = (adv29 & not_128)
+    Next(test9) = and_81
+    or_58 = (adv29 | accum9)
+    Next(accum9) = or_58
+
+  test10 = accum9
+  accum10 = accum9
+  while test10:
+    m24 = (test10 & CC__1_9_b_1f_21_7f)
+    adv30 = pablo.Advance(m24, 1)
+    not_129 = (~accum10)
+    and_82 = (adv30 & not_129)
+    Next(test10) = and_82
+    or_59 = (adv30 | accum10)
+    Next(accum10) = or_59
+
+  m25 = (accum10 & CC__2f)
+  adv31 = pablo.Advance(m25, 1)
+  m26 = (adv31 & CC__4f)
+  adv32 = pablo.Advance(m26, 1)
+  m27 = (adv32 & CC__44)
+  advance3 = pablo.Advance(m27, 1)
+  lowerbound7 = (advance3 & CC__20)
+  adv33 = pablo.Advance(lowerbound7, 1)
+  test11 = adv33
+  accum11 = adv33
+  while test11:
+    m28 = (test11 & CC__20)
+    adv34 = pablo.Advance(m28, 1)
+    not_130 = (~accum11)
+    and_83 = (adv34 & not_130)
+    Next(test11) = and_83
+    or_60 = (adv34 | accum11)
+    Next(accum11) = or_60
+
+  lowerbound8 = (accum11 & CC__1_9_b_1f_21_7f)
+  adv35 = pablo.Advance(lowerbound8, 1)
+  test12 = adv35
+  accum12 = adv35
+  while test12:
+    m29 = (test12 & CC__1_9_b_1f_21_7f)
+    adv36 = pablo.Advance(m29, 1)
+    not_131 = (~accum12)
+    and_84 = (adv36 & not_131)
+    Next(test12) = and_84
+    or_61 = (adv36 | accum12)
+    Next(accum12) = or_61
+
+  lowerbound9 = (accum12 & CC__20)
+  adv37 = pablo.Advance(lowerbound9, 1)
+  test13 = adv37
+  accum13 = adv37
+  while test13:
+    m30 = (test13 & CC__20)
+    adv38 = pablo.Advance(m30, 1)
+    not_132 = (~accum13)
+    and_85 = (adv38 & not_132)
+    Next(test13) = and_85
+    or_62 = (adv38 | accum13)
+    Next(accum13) = or_62
+
+  lowerbound10 = (accum13 & CC__1_9_b_1f_21_7f)
+  adv39 = pablo.Advance(lowerbound10, 1)
+  test14 = adv39
+  accum14 = adv39
+  while test14:
+    m31 = (test14 & CC__1_9_b_1f_21_7f)
+    adv40 = pablo.Advance(m31, 1)
+    not_133 = (~accum14)
+    and_86 = (adv40 & not_133)
+    Next(test14) = and_86
+    or_63 = (adv40 | accum14)
+    Next(accum14) = or_63
+
+  lowerbound11 = (accum14 & CC__20)
+  adv41 = pablo.Advance(lowerbound11, 1)
+  test15 = adv41
+  accum15 = adv41
+  while test15:
+    m32 = (test15 & CC__20)
+    adv42 = pablo.Advance(m32, 1)
+    not_134 = (~accum15)
+    and_87 = (adv42 & not_134)
+    Next(test15) = and_87
+    or_64 = (adv42 | accum15)
+    Next(accum15) = or_64
+
+  lowerbound12 = (accum15 & CC__1_9_b_1f_21_7f)
+  adv43 = pablo.Advance(lowerbound12, 1)
+  test16 = adv43
+  accum16 = adv43
+  while test16:
+    m33 = (test16 & CC__1_9_b_1f_21_7f)
+    adv44 = pablo.Advance(m33, 1)
+    not_135 = (~accum16)
+    and_88 = (adv44 & not_135)
+    Next(test16) = and_88
+    or_65 = (adv44 | accum16)
+    Next(accum16) = or_65
+
+  m34 = (accum16 & CC__20)
+  alt1 = (m6 | m34)
+  output.matches = alt1
